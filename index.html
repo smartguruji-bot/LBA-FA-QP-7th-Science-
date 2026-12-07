@@ -2,315 +2,898 @@
 <html lang="mr">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>इयत्ता 7 वी विज्ञान (भाग 1 व 2) - LBA / FA 15/20/30 गुण प्रश्नपत्रिका जनरेटर | SmartGuruji</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-  /* Unique Scoped CSS for Website Security & Styling */
-  #sg_ka_age_relax_2025_root {
-    font-family: 'Noto Sans Devanagari', 'Segoe UI', Roboto, sans-serif;
-    font-size: 1.2rem !important;
-    line-height: 1.85;
-    color: #1e293b;
-    background-color: #f8fafc;
-    padding: 24px;
-    border-radius: 16px;
-    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
-    max-width: 960px;
-    margin: 20px auto;
-  }
-
-  #sg_ka_age_relax_2025_root * {
-    font-size: 1.2rem !important;
-    box-sizing: border-box;
-  }
-
-  .sg_ka_ar_hero_box {
-    background: linear-gradient(135deg, #0f172a 0%, #1d4ed8 100%);
-    color: #ffffff;
-    padding: 28px 24px;
-    border-radius: 14px;
-    text-align: center;
-    margin-bottom: 26px;
-    box-shadow: 0 6px 18px rgba(29, 78, 216, 0.25);
-  }
-
-  .sg_ka_ar_hero_title {
-    font-weight: 800;
-    margin: 0 0 14px 0;
-    color: #ffffff;
-    border-bottom: 2px dashed rgba(255, 255, 255, 0.35);
-    padding-bottom: 14px;
-  }
-
-  .sg_ka_ar_order_badge {
-    background-color: rgba(255, 255, 255, 0.16);
-    color: #fde047;
-    padding: 8px 16px;
-    border-radius: 8px;
-    display: inline-block;
-    font-weight: 700;
-  }
-
-  .sg_ka_ar_intro_card {
-    background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
-    border-left: 6px solid #059669;
-    padding: 20px;
-    border-radius: 10px;
-    margin-bottom: 26px;
-    color: #064e3b;
-  }
-
-  .sg_ka_ar_sec_hdr {
-    background: linear-gradient(90deg, #7c3aed 0%, #4f46e5 100%);
-    color: #ffffff;
-    padding: 12px 20px;
-    border-radius: 10px;
-    font-weight: 700;
-    margin: 28px 0 18px 0;
-    box-shadow: 0 4px 12px rgba(79, 70, 229, 0.2);
-  }
-
-  .sg_ka_ar_highlight_grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 16px;
-    margin-bottom: 26px;
-  }
-
-  .sg_ka_ar_stat_card {
-    background-color: #ffffff;
-    padding: 18px;
-    border-radius: 12px;
-    border-top: 5px solid #f59e0b;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
-  }
-
-  .sg_ka_ar_stat_label {
-    color: #64748b;
-    font-weight: 700;
-    margin-bottom: 6px;
-  }
-
-  .sg_ka_ar_stat_val {
-    color: #0f172a;
-    font-weight: 800;
-  }
-
-  .sg_ka_ar_timeline_list {
-    list-style: none;
-    padding: 0;
-    margin: 0 0 26px 0;
-  }
-
-  .sg_ka_ar_timeline_item {
-    background-color: #ffffff;
-    margin-bottom: 14px;
-    padding: 16px 20px;
-    border-radius: 10px;
-    border-left: 5px solid #0284c7;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
-  }
-
-  .sg_ka_ar_num_pill {
-    background-color: #e0f2fe;
-    color: #0369a1;
-    font-weight: 800;
-    padding: 3px 10px;
-    border-radius: 6px;
-    margin-right: 10px;
-    display: inline-block;
-  }
-
-  .sg_ka_ar_table_wrap {
-    overflow-x: auto;
-    margin-bottom: 26px;
-    border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
-  }
-
-  .sg_ka_ar_table {
-    width: 100%;
-    border-collapse: collapse;
-    background-color: #ffffff;
-  }
-
-  .sg_ka_ar_table th {
-    background-color: #0f766e;
-    color: #ffffff;
-    padding: 14px 16px;
-    text-align: left;
-    font-weight: 700;
-    border: 1px solid #0d9488;
-  }
-
-  .sg_ka_ar_table td {
-    padding: 14px 16px;
-    border: 1px solid #e2e8f0;
-    color: #334155;
-    vertical-align: top;
-  }
-
-  .sg_ka_ar_table tr:nth-child(even) {
-    background-color: #f8fafc;
-  }
-
-  .sg_ka_ar_red_tag {
-    background-color: #fef2f2;
-    color: #dc2626;
-    font-weight: 700;
-    padding: 2px 8px;
-    border-radius: 5px;
-    display: inline-block;
-  }
-
-  .sg_ka_ar_green_tag {
-    background-color: #ecfdf5;
-    color: #059669;
-    font-weight: 700;
-    padding: 2px 8px;
-    border-radius: 5px;
-    display: inline-block;
-  }
-
-  .sg_ka_ar_notice_box {
-    background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
-    border-left: 6px solid #d97706;
-    padding: 20px;
-    border-radius: 10px;
-    color: #78350f;
-    margin-bottom: 24px;
-  }
-
-  .sg_ka_ar_footer_box {
-    background-color: #eff6ff;
-    border: 2px solid #3b82f6;
-    color: #1e3a8a;
-    padding: 20px;
-    border-radius: 12px;
-    text-align: center;
-    font-weight: 600;
-  }
+body{margin:0;padding:0;background:#f1f5f9;color:#1e293b;-webkit-text-size-adjust:100%}
+#sg7SciLba26Root,#sg7SciLba26Root *{box-sizing:border-box}
+#sg7SciLba26Root{width:100%;max-width:1180px;margin:20px auto;padding:0 10px;font-family:"Mukta","Noto Sans Devanagari","Nirmala UI",Mangal,sans-serif!important;color:#1e293b!important;font-size:1.2rem;line-height:1.55}
+#sg7SciLba26Root .sg7sc26-shell{background:#fff;border:1px solid #e2e8f0;border-radius:22px;overflow:hidden;box-shadow:0 18px 38px rgba(15,23,42,.08)}
+#sg7SciLba26Root .sg7sc26-hero{padding:28px 20px 24px;text-align:center;color:#fff!important;background:linear-gradient(135deg,#0f766e,#0369a1 55%,#1e3a8a)}
+#sg7SciLba26Root .sg7sc26-brand{display:flex;justify-content:center;align-items:center;gap:12px;margin-bottom:8px}
+#sg7SciLba26Root .sg7sc26-logo{display:flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:14px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);font-size:26px}
+#sg7SciLba26Root .sg7sc26-brand h2{margin:0!important;color:#fff!important;font-size:1.9rem!important;font-weight:800}
+#sg7SciLba26Root .sg7sc26-hero h3{margin:0!important;color:#e0f2fe!important;font-size:1.35rem!important;font-weight:700}
+#sg7SciLba26Root .sg7sc26-tags{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-top:12px}
+#sg7SciLba26Root .sg7sc26-tag{padding:5px 13px;border-radius:999px;background:rgba(0,0,0,.22);border:1px solid rgba(255,255,255,.28);color:#fff!important;font-size:.9rem;font-weight:700}
+#sg7SciLba26Root .sg7sc26-work{padding:24px;background:#f8fafc}
+#sg7SciLba26Root .sg7sc26-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+#sg7SciLba26Root .sg7sc26-card{background:#fff;border:1px solid #cbd5e1;border-radius:16px;padding:16px 18px;box-shadow:0 4px 8px rgba(15,23,42,.03)}
+#sg7SciLba26Root .sg7sc26-full{grid-column:1/-1}
+#sg7SciLba26Root .sg7sc26-label{display:flex;align-items:center;gap:9px;margin-bottom:9px;font-weight:800;font-size:1.05rem;color:#0f172a!important}
+#sg7SciLba26Root .sg7sc26-step{padding:2px 9px;border-radius:8px;background:#ccfbf1;color:#0f766e!important;font-size:.85rem;font-weight:800}
+#sg7SciLba26Root .sg7sc26-control{width:100%;padding:10px 13px;border:2px solid #cbd5e1;border-radius:10px;background:#fff!important;color:#0f172a!important;font:600 1.02rem inherit;-webkit-appearance:none;appearance:none}
+#sg7SciLba26Root select.sg7sc26-control{background-image:linear-gradient(45deg,transparent 50%,#334155 50%),linear-gradient(135deg,#334155 50%,transparent 50%);background-position:calc(100% - 18px) calc(50% - 2px),calc(100% - 12px) calc(50% - 2px);background-size:6px 6px,6px 6px;background-repeat:no-repeat;padding-right:36px}
+#sg7SciLba26Root .sg7sc26-control:focus{outline:none;border-color:#0f766e;box-shadow:0 0 0 3px rgba(15,118,110,.15)}
+#sg7SciLba26Root .sg7sc26-marksTabs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+#sg7SciLba26Root .sg7sc26-modeTabs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#sg7SciLba26Root .sg7sc26-tabBtn,#sg7SciLba26Root .sg7sc26-markBtn{padding:11px 14px;border:2px solid #cbd5e1;border-radius:12px;background:#f8fafc;color:#1e293b!important;font:700 1rem inherit;cursor:pointer;transition:.2s;text-align:center}
+#sg7SciLba26Root .sg7sc26-tabBtn:hover,#sg7SciLba26Root .sg7sc26-markBtn:hover{border-color:#0f766e;background:#f0fdfa}
+#sg7SciLba26Root .sg7sc26-tabBtn.sg7sc26-active,#sg7SciLba26Root .sg7sc26-markBtn.sg7sc26-active{background:linear-gradient(135deg,#0f766e,#0369a1)!important;color:#fff!important;border-color:transparent;box-shadow:0 4px 12px rgba(3,105,161,.22)}
+#sg7SciLba26Root .sg7sc26-lesson-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+#sg7SciLba26Root .sg7sc26-catTabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+#sg7SciLba26Root .sg7sc26-catBtn{padding:5px 13px;border:1px solid #94a3b8;border-radius:20px;background:#fff;color:#1e293b!important;font:700 .9rem inherit;cursor:pointer}
+#sg7SciLba26Root .sg7sc26-catBtn.sg7sc26-catOn{background:#0f766e!important;color:#fff!important;border-color:#0f766e}
+#sg7SciLba26Root .sg7sc26-selectall{padding:7px 13px;border:0;border-radius:9px;background:#334155!important;color:#fff!important;font:700 .92rem inherit;cursor:pointer}
+#sg7SciLba26Root .sg7sc26-lessons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#sg7SciLba26Root .sg7sc26-lesson{display:flex;gap:9px;align-items:flex-start;padding:9px 11px;background:#f8fafc!important;border:1px solid #cbd5e1;border-radius:10px;cursor:pointer;font-size:.98rem!important;font-weight:700!important;line-height:1.4;color:#0f172a!important;opacity:1!important;visibility:visible!important}
+#sg7SciLba26Root .sg7sc26-lesson span{color:#0f172a!important;display:inline!important;visibility:visible!important}
+#sg7SciLba26Root .sg7sc26-lesson:hover{background:#f0fdfa!important;border-color:#5eead4}
+#sg7SciLba26Root .sg7sc26-lesson input{width:18px;height:18px;margin-top:3px;accent-color:#0f766e;flex-shrink:0}
+#sg7SciLba26Root .sg7sc26-badge{display:inline-block!important;padding:1px 6px;border-radius:5px;font-size:.75rem!important;font-weight:800!important;margin-right:4px}
+#sg7SciLba26Root .sg7sc26-bP1{background:#dbeafe!important;color:#1e40af!important}
+#sg7SciLba26Root .sg7sc26-bP2{background:#fce7f3!important;color:#9d174d!important}
+#sg7SciLba26Root .sg7sc26-actions{margin-top:18px;padding:16px;background:#fff;border:1px solid #cbd5e1;border-radius:16px;display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+#sg7SciLba26Root .sg7sc26-btn{width:100%;padding:12px 10px;border:0;border-radius:10px;color:#fff!important;font:800 .98rem inherit;cursor:pointer;transition:.2s;box-shadow:0 5px 12px rgba(15,23,42,.11)}
+#sg7SciLba26Root .sg7sc26-btn:hover:not(:disabled){transform:translateY(-2px);filter:brightness(1.06)}
+#sg7SciLba26Root .sg7sc26-btn:disabled{opacity:.5;cursor:not-allowed}
+#sg7SciLba26Root .sg7sc26-generate{background:linear-gradient(135deg,#7c3aed,#5b21b6)!important}
+#sg7SciLba26Root .sg7sc26-key{background:#d97706!important}
+#sg7SciLba26Root .sg7sc26-preview{background:#2563eb!important}
+#sg7SciLba26Root .sg7sc26-print{background:#059669!important}
+#sg7SciLba26Root .sg7sc26-status{display:none;margin-top:14px;padding:10px 14px;border-radius:10px;font-size:1rem;font-weight:700;text-align:center}
+#sg7SciLba26Root .sg7sc26-ok{display:block;background:#dcfce7;color:#166534;border:1px solid #86efac}
+#sg7SciLba26Root .sg7sc26-warn{display:block;background:#fef3c7;color:#92400e;border:1px solid #fcd34d}
+#sg7SciLba26Root .sg7sc26-previewArea{display:none;padding:24px;background:#e2e8f0;border-top:1px solid #cbd5e1;overflow-x:auto}
+#sg7SciLba26Root .sg7sc26-previewBar{max-width:210mm;margin:0 auto 14px;display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+#sg7SciLba26Root .sg7sc26-miniTab{padding:7px 16px;border:2px solid #94a3b8;border-radius:50px;background:#fff;color:#1e293b!important;font:700 .95rem inherit;cursor:pointer}
+#sg7SciLba26Root .sg7sc26-miniTab.sg7sc26-active{background:#0f766e!important;color:#fff!important;border-color:#0f766e}
+#sg7SciLba26Root .sg7sc26-sheet{width:210mm;min-height:297mm;margin:0 auto;padding:13mm 14mm 20mm;background:#fff;color:#000!important;box-shadow:0 10px 30px rgba(0,0,0,.15);font-size:15.5px;line-height:1.65;position:relative;border:2.5px solid #000;outline:1px solid #000;outline-offset:-6px}
+#sg7SciLba26Root .sg7sc26-header{text-align:center;border-bottom:2px solid #000;padding-bottom:9px;margin-bottom:14px}
+#sg7SciLba26Root .sg7sc26-school{font-size:21px;font-weight:800;margin:0;color:#000!important}
+#sg7SciLba26Root .sg7sc26-test{font-size:17px;font-weight:800;margin:3px 0 4px;color:#000!important}
+#sg7SciLba26Root .sg7sc26-lessonInfo{font-size:13.5px;font-weight:700;color:#1e293b;margin:0 0 5px}
+#sg7SciLba26Root .sg7sc26-modeBadge{display:inline-block;padding:2px 10px;border:1px solid #000;border-radius:4px;font-size:12.5px;font-weight:800;margin-bottom:5px}
+#sg7SciLba26Root .sg7sc26-meta{display:flex;justify-content:space-between;gap:10px;margin-top:6px;font-size:14px;font-weight:800;flex-wrap:wrap;padding:0 4px}
+#sg7SciLba26Root .sg7sc26-studentRow{display:flex;justify-content:space-between;gap:10px;margin-top:8px;padding-top:7px;border-top:1px dashed #555;font-size:13.5px;font-weight:700;flex-wrap:wrap}
+#sg7SciLba26Root .sg7sc26-sec{margin-bottom:13px}
+#sg7SciLba26Root .sg7sc26-qhead{display:flex;justify-content:space-between;align-items:baseline;font-size:16px;font-weight:800;margin:13px 0 7px;padding-bottom:3px;border-bottom:1px solid #94a3b8}
+#sg7SciLba26Root .sg7sc26-qmarks{font-size:13.5px;font-weight:800;white-space:nowrap;margin-left:10px}
+#sg7SciLba26Root .sg7sc26-qblock{margin:7px 0 11px;break-inside:avoid;page-break-inside:avoid}
+#sg7SciLba26Root .sg7sc26-q{margin:5px 0 4px 10px;font-weight:700}
+#sg7SciLba26Root .sg7sc26-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 14px;margin:4px 0 6px 24px;font-size:14px;font-weight:600;align-items:start}
+#sg7SciLba26Root .sg7sc26-ansLine{display:flex;align-items:flex-end;gap:8px;margin:6px 0 11px 24px;font-size:13.5px;font-weight:700;color:#222}
+#sg7SciLba26Root .sg7sc26-line{flex:1;height:24px;border-bottom:1.2px dotted #444}
+#sg7SciLba26Root .sg7sc26-box{width:94%;height:88px;margin:6px 0 12px 24px;border:1px solid #666;border-radius:4px;background:repeating-linear-gradient(to bottom,transparent 0,transparent 27px,#e2e8f0 27px,#e2e8f0 28px)}
+#sg7SciLba26Root .sg7sc26-medbox{height:122px}
+#sg7SciLba26Root .sg7sc26-longbox{height:154px}
+#sg7SciLba26Root .sg7sc26-qpOnly .sg7sc26-qblock{margin:6px 0 8px}
+#sg7SciLba26Root .sg7sc26-keySheet{display:none;margin-top:24px;border-top:3px dashed #94a3b8;padding-top:16px}
+#sg7SciLba26Root .sg7sc26-keyTitle{text-align:center;text-decoration:underline;font-size:18px;font-weight:800;margin:0 0 12px}
+#sg7SciLba26Root .sg7sc26-keyAns{margin:4px 0 4px 18px;color:#b91c1c;font-weight:700;font-size:14.5px}
+#sg7SciLba26Root .sg7sc26-watermark{position:absolute;right:14px;bottom:9px;font-size:10.5px;color:rgba(0,0,0,.42)!important;font-style:italic;font-weight:800;letter-spacing:.4px;pointer-events:none}
+@media(max-width:900px){#sg7SciLba26Root .sg7sc26-actions{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){#sg7SciLba26Root .sg7sc26-grid,#sg7SciLba26Root .sg7sc26-modeTabs,#sg7SciLba26Root .sg7sc26-lessons{grid-template-columns:1fr}#sg7SciLba26Root .sg7sc26-full{grid-column:auto}}
+@media(max-width:600px){#sg7SciLba26Root .sg7sc26-work{padding:16px}#sg7SciLba26Root .sg7sc26-actions{grid-template-columns:1fr;padding:14px}#sg7SciLba26Root .sg7sc26-marksTabs{grid-template-columns:1fr}#sg7SciLba26Root .sg7sc26-sheet{width:100%;min-height:auto;padding:12px;font-size:14px}#sg7SciLba26Root .sg7sc26-options{grid-template-columns:1fr;margin-left:12px}#sg7SciLba26Root .sg7sc26-ansLine,#sg7SciLba26Root .sg7sc26-box{margin-left:8px;width:96%}}
+@media print{
+  body *{visibility:hidden}
+  #sg7SciLba26Root #sg7sc26Paper,#sg7SciLba26Root #sg7sc26Paper *{visibility:visible}
+  #sg7SciLba26Root #sg7sc26KeySheet{display:none!important}
+  #sg7SciLba26Root #sg7sc26Paper{position:absolute;left:0;top:0;width:100%;margin:0;box-shadow:none}
+}
 </style>
 </head>
 <body>
 
-<div id="sg_ka_age_relax_2025_root">
+<div id="sg7SciLba26Root">
+<div class="sg7sc26-shell">
+<header class="sg7sc26-hero">
+  <div class="sg7sc26-brand"><div class="sg7sc26-logo">🔬</div><h2>SmartGuruji</h2></div>
+  <h3>इयत्ता 7 वी विज्ञान (कुतूहल – भाग 1 व 2) – LBA / FA प्रश्नपत्रिका जनरेटर</h3>
+  <div class="sg7sc26-tags">
+    <span class="sg7sc26-tag">📘 LBA / FA 2026-27</span>
+    <span class="sg7sc26-tag">🎯 15 / 20 / 30 गुण</span>
+    <span class="sg7sc26-tag">📚 सर्व 12 प्रकरणे (भाग 1 व 2)</span>
+    <span class="sg7sc26-tag">📄 QP &amp; Q-Cum-Answer PDF</span>
+  </div>
+</header>
 
-  <!-- Hero Banner -->
-  <div class="sg_ka_ar_hero_box" id="sg_ka_ar_hero_01">
-    <div class="sg_ka_ar_hero_title">
-      सरकारी नोकरीच्या प्रतीक्षेत असलेल्या उमेदवारांसाठी मोठा दिलासा: कमाल वयोमर्यादेत 3 वर्षांची सूट जाहीर!
+<section class="sg7sc26-work">
+<div class="sg7sc26-grid">
+  <div class="sg7sc26-card">
+    <div class="sg7sc26-label"><span class="sg7sc26-step">1</span>शाळेचे नाव</div>
+    <input id="sg7sc26School" class="sg7sc26-control" type="text" placeholder="उदा. सरकारी मराठी उच्च प्राथमिक शाळा">
+  </div>
+  <div class="sg7sc26-card">
+    <div class="sg7sc26-label"><span class="sg7sc26-step">2</span>चाचणीचे नाव</div>
+    <input id="sg7sc26Test" class="sg7sc26-control" type="text" placeholder="उदा. आकारिक मूल्यमापन (FA) / LBA घटक चाचणी">
+  </div>
+
+  <div class="sg7sc26-card">
+    <div class="sg7sc26-label"><span class="sg7sc26-step">3</span>एकूण गुण निवडा (15 / 20 / 30)</div>
+    <div class="sg7sc26-marksTabs" id="sg7sc26MarksTabs">
+      <button type="button" class="sg7sc26-markBtn" data-marks="15">15 गुण</button>
+      <button type="button" class="sg7sc26-markBtn sg7sc26-active" data-marks="20">20 गुण</button>
+      <button type="button" class="sg7sc26-markBtn" data-marks="30">30 गुण</button>
     </div>
-    <div class="sg_ka_ar_order_badge">
-      शासन आदेश क्र.: सिआसुइ 262 सेनेनि 2025 | दिनांक: 29.09.2025
+  </div>
+
+  <div class="sg7sc26-card">
+    <div class="sg7sc26-label"><span class="sg7sc26-step">4</span>वेळ निवडा</div>
+    <select id="sg7sc26Time" class="sg7sc26-control">
+      <option value="30">वेळ: 30 मिनिटे</option>
+      <option value="45" selected="">वेळ: 45 मिनिटे</option>
+      <option value="60">वेळ: 60 मिनिटे</option>
+      <option value="90">वेळ: 90 मिनिटे</option>
+    </select>
+  </div>
+
+  <div class="sg7sc26-card sg7sc26-full">
+    <div class="sg7sc26-label"><span class="sg7sc26-step">5</span>पेपर / PDF चा प्रकार निवडा</div>
+    <div class="sg7sc26-modeTabs">
+      <button type="button" class="sg7sc26-tabBtn sg7sc26-active" data-mode="qcas">📝 प्रश्न-कम-उत्तरपत्रिका (Question Cum Answer Sheet)</button>
+      <button type="button" class="sg7sc26-tabBtn" data-mode="qp">📄 फक्त प्रश्नपत्रिका (Question Paper Only)</button>
     </div>
   </div>
 
-  <!-- Intro Card -->
-  <div class="sg_ka_ar_intro_card" id="sg_ka_ar_intro_02">
-    <strong>प्रिय स्पर्धा परीक्षा उमेदवार आणि नागरिकांनो,</strong><br>
-    कर्नाटक राज्यात सरकारी नोकरीची तयारी करणाऱ्या लाखो तरुणांसाठी अत्यंत आनंदाची बातमी आहे. कर्नाटक सरकारच्या सिब्बंदी आणि प्रशासकीय सुधारणा विभागाने (DPAR) दिनांक <strong>29.09.2025</strong> रोजी एक ऐतिहासिक शासन आदेश जारी केला आहे. या आदेशानुसार, राज्य नागरी सेवांमधील (State Civil Services) सरळसेवा भरतीसाठी (Direct Recruitment) सर्व प्रवर्गातील उमेदवारांना कमाल वयोमर्यादेत (Upper Age Limit) एकवेळची उपाययोजना (One-Time Measure) म्हणून <strong>3 वर्षांची सूट</strong> देण्यात आली आहे.
-  </div>
-
-  <!-- Quick Highlights Grid -->
-  <div class="sg_ka_ar_highlight_grid" id="sg_ka_ar_grid_03">
-    <div class="sg_ka_ar_stat_card">
-      <div class="sg_ka_ar_stat_label">वयोमर्यादेत सूट</div>
-      <div class="sg_ka_ar_stat_val">3 वर्षे (One-Time Measure)</div>
+  <div class="sg7sc26-card sg7sc26-full">
+    <div class="sg7sc26-lesson-head">
+      <div class="sg7sc26-label" style="margin:0"><span class="sg7sc26-step">6</span>एक किंवा अनेक प्रकरणे निवडा (भाग 1 व भाग 2 – सर्व 12 प्रकरणे)</div>
+      <button type="button" id="sg7sc26SelectAll" class="sg7sc26-selectall">दिसणारे सर्व निवडा / काढा</button>
     </div>
-    <div class="sg_ka_ar_stat_card">
-      <div class="sg_ka_ar_stat_label">पात्र प्रवर्ग</div>
-      <div class="sg_ka_ar_stat_val">सर्व प्रवर्गातील उमेदवार (All Categories)</div>
+    <div class="sg7sc26-catTabs" id="sg7sc26CatTabs">
+      <button type="button" class="sg7sc26-catBtn sg7sc26-catOn" data-cat="all">सर्व प्रकरणे (12)</button>
+      <button type="button" class="sg7sc26-catBtn" data-cat="p1">भाग 1 (प्रकरण 1 ते 6)</button>
+      <button type="button" class="sg7sc26-catBtn" data-cat="p2">भाग 2 (प्रकरण 7 ते 12)</button>
     </div>
-    <div class="sg_ka_ar_stat_card">
-      <div class="sg_ka_ar_stat_label">लागू कालावधी</div>
-      <div class="sg_ka_ar_stat_val">29.09.2025 ते 31.12.2027 पर्यंत</div>
-    </div>
+    <div class="sg7sc26-lessons" id="sg7sc26Lessons"></div>
   </div>
-
-  <!-- Background & Chronology -->
-  <div class="sg_ka_ar_sec_hdr" id="sg_ka_ar_hdr_04">
-    1. हा निर्णय का घेण्यात आला? संपूर्ण पार्श्वभूमी समजून घ्या
-  </div>
-
-  <p style="margin-bottom: 16px;">
-    मागील काही महिन्यांपासून राज्यातील सरळसेवा भरती प्रक्रिया तात्पुरती थांबली होती, ज्यामुळे अनेक पात्र उमेदवारांचे वय वाढून त्यांची संधी हुकण्याची भीती निर्माण झाली होती. या संपूर्ण घटनाक्रमाचा तपशील खालीलप्रमाणे आहे:
-  </p>
-
-  <ul class="sg_ka_ar_timeline_list" id="sg_ka_ar_list_05">
-    <li class="sg_ka_ar_timeline_item">
-      <span class="sg_ka_ar_num_pill">01</span>
-      <strong>भरती प्रक्रियेला तात्पुरती स्थगिती (28.10.2024 पासून):</strong> कर्नाटक राज्यात अनुसूचित जातींमधील अंतर्गत आरक्षण (Internal Reservation) लागू होईपर्यंत, दिनांक 25.11.2024, 29.03.2025 आणि 11.04.2025 च्या परिपत्रकांनुसार (क्र. सिआसुइ 388 सेनेनि 2024) सर्व भरती प्राधिकरणांना 28.10.2024 पासून नवीन सरळसेवा किंवा बॅकलॉग भरतीच्या जाहिराती न काढण्याचे निर्देश दिले होते.
-    </li>
-    <li class="sg_ka_ar_timeline_item">
-      <span class="sg_ka_ar_num_pill">02</span>
-      <strong>विशेष मंत्रिमंडळ बैठक (18.08.2025):</strong> निवृत्त न्यायमूर्ती डॉ. एच. एन. नागमोहन दास यांच्या एकसदस्यीय आयोगाच्या अहवालावर चर्चा करण्यासाठी 18.08.2025 रोजी विशेष मंत्रिमंडळ बैठक झाली. यात घेण्यात आलेल्या 7 निर्णयांपैकी 4 थ्या मुद्द्यानुसार, अंतर्गत आरक्षणाचा आदेश निघताच रखडलेली सरळसेवा भरती पुन्हा सुरू करण्याचे आणि उमेदवारांचे नुकसान टाळण्यासाठी वयोमर्यादेत सूट देण्याचे ठरले.
-    </li>
-    <li class="sg_ka_ar_timeline_item">
-      <span class="sg_ka_ar_num_pill">03</span>
-      <strong>पहिला आदेश - 2 वर्षांची सूट (06.09.2025):</strong> मंत्रिमंडळाच्या निर्णयानुसार, शासनाने 06.09.2025 रोजी आदेश क्रमांक सिआसुइ 249 सेनेनि 2025 काढून 31.12.2027 पर्यंत निघणाऱ्या जाहिरातींसाठी 2 वर्षांची वयोमर्यादा सूट जाहीर केली होती.
-    </li>
-    <li class="sg_ka_ar_timeline_item">
-      <span class="sg_ka_ar_num_pill">04</span>
-      <strong>उमेदवारांची मागणी आणि अंतिम निर्णय (29.09.2025):</strong> अनेक नोकरीच्छुक उमेदवार, लोकप्रतिनिधी आणि संघटनांनी ही सूट 5 वर्षांपर्यंत वाढवण्याची मागणी केली होती. शासनाने या निवेदनांचा सहानुभूतीपूर्वक विचार करून 06.09.2025 चा जुना आदेश मागे घेतला आणि नवीन आदेशानुसार <strong>3 वर्षांची सूट</strong> मंजूर केली आहे.
-    </li>
-  </ul>
-
-  <!-- Comparison Table -->
-  <div class="sg_ka_ar_sec_hdr" id="sg_ka_ar_hdr_06">
-    2. जुना आदेश विरुद्ध नवीन आदेश: महत्त्वाचे बदल एका नजरेत
-  </div>
-
-  <div class="sg_ka_ar_table_wrap" id="sg_ka_ar_table_07">
-    <table class="sg_ka_ar_table">
-      <thead>
-        <tr>
-          <th style="width: 30%;">तपशील</th>
-          <th style="width: 35%;">जुना आदेश (रद्द केला आहे)</th>
-          <th style="width: 35%;">नवीन आदेश (सध्या लागू)</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td><strong>आदेश क्रमांक व दिनांक</strong></td>
-          <td>सिआसुइ 249 सेनेनि 2025<br>दिनांक: 06.09.2025</td>
-          <td>सिआसुइ 262 सेनेनि 2025<br>दिनांक: 29.09.2025</td>
-        </tr>
-        <tr>
-          <td><strong>कमाल वयोमर्यादेत सूट</strong></td>
-          <td><span class="sg_ka_ar_red_tag">2 वर्षे</span></td>
-          <td><span class="sg_ka_ar_green_tag">3 वर्षे (1 वर्षाने वाढ)</span></td>
-        </tr>
-        <tr>
-          <td><strong>लागू होणारे प्रवर्ग</strong></td>
-          <td>सर्व प्रवर्ग (All Categories)</td>
-          <td>सर्व प्रवर्ग (All Categories)</td>
-        </tr>
-        <tr>
-          <td><strong>मुदत (Validity)</strong></td>
-          <td>31.12.2027 पर्यंतच्या जाहिराती</td>
-          <td>29.09.2025 ते 31.12.2027 पर्यंतच्या जाहिराती</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-
-  <!-- Important Points for Aspirants -->
-  <div class="sg_ka_ar_sec_hdr" id="sg_ka_ar_hdr_08">
-    3. उमेदवारांसाठी अत्यंत महत्त्वाच्या बाबी
-  </div>
-
-  <div class="sg_ka_ar_notice_box" id="sg_ka_ar_notice_09">
-    <strong>📌 हे लक्षात ठेवा:</strong><br>
-    1. ही 3 वर्षांची सूट संबंधित पदाच्या भरती नियमांमध्ये (Recruitment Rules) आधीच निश्चित केलेल्या कमाल वयोमर्यादेवर अतिरिक्त म्हणून मिळेल.<br>
-    2. हा लाभ फक्त <strong>29.09.2025 नंतर ते 31.12.2027 पर्यंत</strong> प्रसिद्ध होणाऱ्या राज्य नागरी सेवेतील सरळसेवा भरतीच्या (Direct Recruitment) जाहिरातींसाठीच लागू राहील.<br>
-    3. कर्नाटक लोकसेवा आयोग (KPSC), विविध शासकीय विभाग, जिल्हाधिकारी कार्यालये, जिल्हा पंचायत आणि पोलीस विभाग यांसारख्या सर्व प्रमुख भरती प्राधिकरणांना या आदेशाच्या प्रती पाठवण्यात आल्या आहेत.
-  </div>
-
-  <!-- Footer CTA -->
-  <div class="sg_ka_ar_footer_box" id="sg_ka_ar_footer_10">
-    🎯 सरकारी नोकरीची तयारी करणाऱ्या सर्व उमेदवारांसाठी ही एक मोठी संधी आहे. वयोमर्यादेची चिंता सोडून आता आगामी 2025, 2026 आणि 2027 मधील भरती परीक्षांची जोमाने तयारी सुरू करा! ही महत्त्वाची माहिती तुमच्या सर्व मित्रांपर्यंत नक्की शेअर करा.
-  </div>
-
 </div>
 
+<div class="sg7sc26-actions">
+  <button type="button" id="sg7sc26Generate" class="sg7sc26-btn sg7sc26-generate">📄 पेपर तयार करा</button>
+  <button type="button" id="sg7sc26Key" class="sg7sc26-btn sg7sc26-key" disabled="">🔑 उत्तरतालिका दाखवा / लपवा</button>
+  <button type="button" id="sg7sc26Preview" class="sg7sc26-btn sg7sc26-preview" disabled="">👁️ Preview पाहा</button>
+  <button type="button" id="sg7sc26Print" class="sg7sc26-btn sg7sc26-print" disabled="">🖨️ Print / Save PDF</button>
+</div>
+<div id="sg7sc26Status" class="sg7sc26-status"></div>
+</section>
+
+<section id="sg7sc26PreviewArea" class="sg7sc26-previewArea">
+  <div class="sg7sc26-previewBar">
+    <button type="button" class="sg7sc26-miniTab sg7sc26-active" data-mode="qcas">📝 Question Cum Answer Sheet</button>
+    <button type="button" class="sg7sc26-miniTab" data-mode="qp">📄 Question Paper Only</button>
+  </div>
+  <div id="sg7sc26Paper" class="sg7sc26-sheet"></div>
+</section>
+</div>
+</div>
+
+<script>
+(function(){
+"use strict";
+function initSg7Sci26(){
+var root=document.getElementById("sg7SciLba26Root");
+if(!root||root.getAttribute("data-ready")==="1") return;
+root.setAttribute("data-ready","1");
+
+var DB={
+"1":{
+  part:"p1", title:"सतत विकसित होणारे विज्ञानाचे विश्व",
+  mcq:[
+    ["वैज्ञानिक पद्धतीचा योग्य क्रम खालीलपैकी कोणता आहे?",["निष्कर्ष -> प्रयोग -> निरीक्षण","निरीक्षण -> गृहीतक -> प्रयोग -> निष्कर्ष","गृहीतक -> निष्कर्ष -> निरीक्षण -> प्रयोग","प्रयोग -> निरीक्षण -> निष्कर्ष -> गृहीतक"],"B) निरीक्षण -> गृहीतक -> प्रयोग -> निष्कर्ष"],
+    ["विज्ञानातील एखादा सिद्धांत किंवा नियम कधी बदलतो?",["समाज तो स्वीकारत नाही तेव्हा","नवीन आणि अधिक अचूक पुरावे सापडतात तेव्हा","शास्त्रज्ञांना कंटाळा येतो तेव्हा","जुनी पुस्तके हरवतात तेव्हा"],"B) नवीन आणि अधिक अचूक पुरावे सापडतात तेव्हा"],
+    ["हवामानाचा अंदाज आणि दूरसंचार प्रणालींमध्ये क्रांतिकारी बदल घडवून आणणारे तंत्रज्ञान म्हणजे ________.",["वाफेचे इंजिन","कृत्रिम उपग्रह (Artificial Satellites)","सूक्ष्मदर्शक","पाऱ्याचा तापमापक"],"B) कृत्रिम उपग्रह (Artificial Satellites)"],
+    ["विज्ञान म्हणजे ________.",["केवळ तथ्य आणि माहितीचा संग्रह","सतत शिकण्याची आणि शोध घेण्याची प्रक्रिया","पाठ करण्याच्या नियमांची यादी","एक न बदलणारे अंतिम सत्य"],"B) सतत शिकण्याची आणि शोध घेण्याची प्रक्रिया"],
+    ["पडताळणी किंवा पुराव्याशिवाय कोणतीही गोष्ट थेट स्वीकार न करण्याला काय म्हणतात?",["अंधश्रद्धा","वैज्ञानिक दृष्टिकोन","वैयक्तिक श्रद्धा","कल्पनाशक्ती"],"B) वैज्ञानिक दृष्टिकोन"],
+    ["नैसर्गिक घटना समजून घेण्यासाठी वैज्ञानिक पद्धतीची पहिली पायरी म्हणजे ________.",["निष्कर्षापर्यंत पोहोचणे","सूत्रे पाठ करणे","बारकाईने निरीक्षण करणे आणि प्रश्न विचारणे","प्रयोगाचे निकाल लिहिणे"],"C) बारकाईने निरीक्षण करणे आणि प्रश्न विचारणे"]
+  ],
+  obj:[
+    ["रिकामी जागा भरा : विज्ञानाच्या तत्त्वांचा वापर करून मानवी सोयीसाठी नवीन उपकरणे तयार करण्याला ________ म्हणतात.","तंत्रज्ञान"],
+    ["रिकामी जागा भरा : तात्पुरत्या गृहीतकाची प्रयोगाद्वारे पडताळणी केल्यानंतर मिळणाऱ्या निकालाला ________ म्हणतात.","निष्कर्ष"],
+    ["सहसंबंध ओळखा : दुर्बीण : खगोलशास्त्र :: सूक्ष्मदर्शक : ________","सूक्ष्मजीवशास्त्र / सूक्ष्मजीवांचा अभ्यास"],
+    ["सहसंबंध ओळखा : पारंपरिक श्रद्धा : आंधळा स्वीकार :: वैज्ञानिक दृष्टिकोन : ________","पुराव्यावर आधारित विचार / पडताळणी"]
+  ],
+  m1:[
+    ["विज्ञान म्हणजे काय?","निसर्गातील घटनांचे निरीक्षण, प्रयोग आणि पुराव्यांच्या आधारे सत्य शोधण्याची सतत चालणारी प्रक्रिया म्हणजे विज्ञान."],
+    ["गृहीतक (Hypothesis) म्हणजे काय?","एखाद्या प्रश्नाचे प्रयोगापूर्वी मांडलेले संभाव्य व पडताळणीयोग्य उत्तर म्हणजे गृहीतक."],
+    ["वैज्ञानिक दृष्टिकोन म्हणजे काय?","पुराव्याशिवाय कोणतीही गोष्ट न स्वीकारता प्रश्न विचारून व पडताळणी करून सत्य शोधणे म्हणजे वैज्ञानिक दृष्टिकोन."],
+    ["विज्ञानाला 'सतत चालणारी प्रक्रिया' का म्हटले जाते?","कारण नवीन पुरावे व शोध सापडल्यावर जुन्या सिद्धांतांमध्ये सुधारणा होऊन ज्ञान सतत विकसित होत राहते."]
+  ],
+  m2:[
+    ["'विज्ञान कधीही स्थिर नसते; ते गतिमान असते' – या विधानाचे थोडक्यात स्पष्टीकरण द्या.","नवीन पुरावे, निरीक्षणे आणि संशोधनाद्वारे जुन्या वैज्ञानिक सिद्धांतांमध्ये बदल व सुधारणा होतात; त्यामुळे विज्ञान कधीही स्थिर न राहता सतत प्रगती करत राहते."],
+    ["तंत्रज्ञान म्हणजे काय? विज्ञान आणि तंत्रज्ञान यांच्यातील संबंध काय आहे?","वैज्ञानिक तत्त्वांचा वापर करून मानवी जीवन सुकर करणारी उपकरणे व पद्धती तयार करणे म्हणजे तंत्रज्ञान. विज्ञान निसर्गाचे नियम शोधते तर तंत्रज्ञान त्यांचा व्यावहारिक उपयोग करते."],
+    ["दैनंदिन जीवनात विज्ञानाची भूमिका काय आहे? दोन उदाहरणे द्या.","विज्ञान आपले जीवन सोपे, सुरक्षित व वेगवान बनवते. उदा. आजारावरील औषधे व लसीकरण, तसेच मोबाईल व इंटरनेटद्वारे तत्काळ संपर्क."]
+  ],
+  m3:[
+    ["वैज्ञानिक पद्धतीच्या प्रमुख पायऱ्यांची यादी करून स्पष्ट करा.","1) निरीक्षण करणे आणि प्रश्न विचारणे. 2) संभाव्य गृहीतक मांडणे. 3) गृहीतकाची प्रयोगाद्वारे पडताळणी करणे. 4) मिळालेल्या पुराव्यांचे विश्लेषण करून निष्कर्षापर्यंत पोहोचणे."],
+    ["बदलत्या विज्ञान जगतात संगणक आणि इंटरनेटच्या भूमिकेबद्दल लिहा.","संगणक व इंटरनेटमुळे माहितीचे संकलन, विश्लेषण आणि देवाणघेवाण अत्यंत वेगवान झाली आहे. यामुळे शिक्षण, वैद्यकीय सेवा, अवकाश संशोधन व हवामान अंदाजात क्रांतिकारी प्रगती झाली आहे."],
+    ["वैज्ञानिक दृष्टिकोन जोपासणे का महत्त्वाचे आहे? तीन कारणे लिहा.","1) अंधश्रद्धा व चुकीच्या समजुती दूर होतात. 2) समस्यांवर तार्किक व अचूक उपाय शोधता येतात. 3) समाजाची आरोग्य, पर्यावरण व तंत्रज्ञानात प्रगती होते."]
+  ],
+  m4:[
+    ["विज्ञान आणि तंत्रज्ञानाच्या प्रगतीचे मानवी जीवनावर होणारे सकारात्मक आणि नकारात्मक परिणाम सविस्तर स्पष्ट करा.","सकारात्मक परिणाम: आरोग्यसेवा व लसीकरणामुळे आयुर्मान वाढले, दळणवळण व संवाद वेगवान झाला, शेती उत्पादन वाढले. नकारात्मक परिणाम: औद्योगिकरणामुळे हवा-पाणी प्रदूषण वाढले, नैसर्गिक संसाधनांचा अतिवापर झाला आणि शस्त्रास्त्रांचा गैरवापर वाढला. त्यामुळे विज्ञानाचा वापर मानवतेच्या कल्याणासाठीच करावा."]
+  ]
+},
+"2":{
+  part:"p1", title:"जाणूया पदार्थ: आम्लधर्मी, अल्कलीधर्मी आणि उदासीन",
+  mcq:[
+    ["खालीलपैकी कोणत्या द्रावणात निळा लिटमस कागद लाल होतो?",["सोडियम बायकार्बोनेट द्रावण","कॅल्शियम हायड्रॉक्साइड द्रावण","पोटॅशियम हायड्रॉक्साइड द्रावण","हायड्रोक्लोरिक आम्ल"],"D) हायड्रोक्लोरिक आम्ल"],
+    ["लिटमस कागद खालीलपैकी कोणत्या नैसर्गिक पदार्थापासून मिळतो?",["दगडफूल (Lichen)","शेवंतीचे फूल","झेंडूचे फूल","कमळाचे फूल"],"A) दगडफूल (Lichen)"],
+    ["अल्कली (Base) चा स्वाद कसा असतो?",["आंबट","कडू","गोड","खारट"],"B) कडू"],
+    ["खालीलपैकी रासायनिक (कृत्रिम) निदर्शक ओळखा.",["हळद","लिटमस कागद","फिनॉल्फ्थॅलीन","जास्वंदाची पाकळी"],"C) फिनॉल्फ्थॅलीन"],
+    ["ॲसिटिक आम्ल असलेला पदार्थ कोणता?",["पालक","दही","व्हिनेगर","कच्चा आंबा"],"C) व्हिनेगर"],
+    ["मुंगी चावल्यावर जळजळ निर्माण करणारे आम्ल कोणते?",["सायट्रिक आम्ल","टार्टारिक आम्ल","ऑक्झॅलिक आम्ल","फॉर्मिक आम्ल"],"D) फॉर्मिक आम्ल"],
+    ["हळद सूचक अल्कलीमध्ये (साबणाच्या द्रावणात) टाकल्यास कोणत्या रंगात बदलतो?",["लाल","काळा","हिरवा","निळा"],"A) लाल"]
+  ],
+  obj:[
+    ["रिकामी जागा भरा : लिंबाच्या रसात आढळणारे मुख्य आम्ल ________ आहे.","सायट्रिक आम्ल"],
+    ["रिकामी जागा भरा : चिंचेत असलेले आम्ल ________ आम्ल आहे.","टार्टारिक"],
+    ["रिकामी जागा भरा : आवळ्यात विपुल प्रमाणात असणारे जीवनसत्त्व ________ आहे.","जीवनसत्त्व C (ॲस्कॉर्बिक आम्ल)"],
+    ["चूक की बरोबर ते लिहा : आम्लपित्त (Acidity) झाल्यास आपण अँटासिड (प्रतिआम्ल) घ्यावे.","बरोबर."],
+    ["जोडी जुळवा : (1) दही  (2) बेकिंग सोडा","(1) लॅक्टिक आम्ल  (2) सोडियम बायकार्बोनेट"]
+  ],
+  m1:[
+    ["हायड्रोक्लोरिक आम्लाचे रासायनिक सूत्र काय आहे?","HCl"],
+    ["'आधुनिक भारतीय रसायनशास्त्राचे जनक' कोणाला म्हटले जाते?","आचार्य प्रफुल्लचंद्र राय यांना."],
+    ["चुन्याच्या पाण्यात असलेल्या अल्कलीचे नाव सांगा.","कॅल्शियम हायड्रॉक्साइड Ca(OH)2."],
+    ["गंधसूचक (Olfactory indicators) म्हणजे काय?","ज्या पदार्थांचा वास आम्ल किंवा अल्कलीमध्ये बदलतो (उदा. कांदा, व्हॅनिला) त्यांना गंधसूचक म्हणतात."]
+  ],
+  m2:[
+    ["सूचक (निदर्शक) म्हणजे काय? दोन नैसर्गिक निदर्शकांची नावे लिहा.","जे पदार्थ आम्ल किंवा अल्कलीच्या संपर्कात आल्यावर आपला रंग बदलून द्रावणाचा स्वभाव दर्शवितात त्यांना सूचक म्हणतात. उदा. लिटमस, हळद, जास्वंदाच्या पाकळ्या."],
+    ["उदासिनीकरण अभिक्रिया म्हणजे काय? एक उदाहरण द्या.","आम्ल आणि अल्कली यांच्यात रासायनिक अभिक्रिया होऊन क्षार (लवण), पाणी आणि उष्णता तयार होते, या क्रियेला उदासिनीकरण म्हणतात. उदा. HCl + NaOH -> NaCl + H2O."],
+    ["आम्लपर्जन्य (Acid rain) म्हणजे काय? त्यास कारणीभूत दोन वायूंची नावे लिहा.","पावसाच्या पाण्यात हवेतील सल्फर डाय-ऑक्साइड व नायट्रोजन डाय-ऑक्साइड विरघळून सल्फ्युरिक व नायट्रिक आम्ल तयार होते व पाऊस आम्लीय होतो, याला आम्लपर्जन्य म्हणतात."]
+  ],
+  m3:[
+    ["मुंगी चावल्यावर त्वचेवर कॅलामाइन द्रावण किंवा बेकिंग सोडा का लावला जातो?","मुंगी चावल्यावर ती त्वचेत फॉर्मिक आम्ल सोडते, ज्यामुळे जळजळ होते. बेकिंग सोडा किंवा कॅलामाइन द्रावण (झिंक कार्बोनेट) हे अल्कलीधर्मी असल्याने ते आम्लाचे उदासिनीकरण करून जळजळ शांत करतात."],
+    ["कारखान्यांतील टाकाऊ पदार्थ पाण्यात सोडण्यापूर्वी उदासीन का केले पाहिजेत?","अनेक कारखान्यांतील टाकाऊ पदार्थांमध्ये तीव्र आम्ले असतात. ते थेट नद्या किंवा तलावांत सोडल्यास मासे व इतर जलचर सजीव नष्ट होतील; म्हणून त्यात अल्कली (निवळलेला चुना) मिसळून ते उदासीन करणे आवश्यक आहे."],
+    ["नैसर्गिक आणि मानवनिर्मित निदर्शकांमधील फरक उदाहरणासह लिहा.","नैसर्गिक निदर्शक निसर्गातील वनस्पतींपासून मिळतात (उदा. लिटमस, हळद, जास्वंद). मानवनिर्मित निदर्शक प्रयोगशाळेत रसायनांपासून तयार केले जातात (उदा. फिनॉल्फ्थॅलीन, मिथाइल ऑरेंज)."]
+  ],
+  m4:[
+    ["आम्ल आणि अल्कली यांतील मुख्य चार फरक लिहा व दैनंदिन जीवनातील उदासिनीकरणाचे दोन उपयोग स्पष्ट करा.","आम्ल: चवीला आंबट, निळा लिटमस लाल करतात, H+ आयन देतात (उदा. लिंबाचा रस). अल्कली: चवीला कडू व स्पर्शाला बुळबुळीत, लाल लिटमस निळा करतात, OH- आयन देतात (उदा. साबण). उपयोग: 1) अपचन/आम्लपित्तावर मिल्क ऑफ मॅग्नेशिया (अँटासिड) घेणे. 2) आम्लीय मातीवर निवळलेला चुना वापरणे."]
+  ]
+},
+"3":{
+  part:"p1", title:"विद्युत शक्ती: विद्युत मंडळ आणि त्याचे भाग",
+  mcq:[
+    ["बल्बच्या आत प्रकाश देणाऱ्या पातळ तारेला काय म्हणतात?",["जोडणी","तंतू (Filament)","टोक","स्विच"],"B) तंतू (Filament)"],
+    ["बल्बचा तंतू बनविण्यासाठी सामान्यतः कोणता धातू वापरला जातो?",["तांबे","लोखंड","टंगस्टन","ॲल्युमिनियम"],"C) टंगस्टन"],
+    ["साध्या विद्युत मंडळात विद्युत प्रवाह कोणत्या दिशेने वाहतो?",["ऋण टोकाकडून धन टोकाकडे","धन टोकाकडून ऋण टोकाकडे","कोणत्याही दिशेने","धन टोकाकडून धन टोकाकडे"],"B) धन टोकाकडून ऋण टोकाकडे"],
+    ["दोन किंवा अधिक विद्युत घट एका रांगेत जोडून तयार होणाऱ्या रचनेला काय म्हणतात?",["जनित्र","मोटर","विद्युत घटसंच (Battery)","फ्यूज"],"C) विद्युत घटसंच (Battery)"],
+    ["खालीलपैकी विद्युतवाहक (Conductor) चे उदाहरण कोणते आहे?",["प्लॅस्टिकची पट्टी","लाकडाचा तुकडा","ग्रॅफाइट (पेन्सिलचे शिस)","काच"],"C) ग्रॅफाइट (पेन्सिलचे शिस)"],
+    ["मंडळ आकृत्यांमध्ये विद्युत घटाच्या चिन्हातील लांब व पातळ रेषा काय दर्शविते?",["ऋण टोक","धन टोक","स्विच","तार"],"B) धन टोक"]
+  ],
+  obj:[
+    ["रिकामी जागा भरा : विद्युत घटाची धातूची टोपी हे त्याचे ________ टोक आहे.","धन (+)"],
+    ["रिकामी जागा भरा : स्विच 'OFF' स्थितीत असताना विद्युत मंडळ ________ असते.","उघडे / अपूर्ण"],
+    ["रिकामी जागा भरा : कोरड्या विद्युत घटामध्ये साठवलेली ________ ऊर्जा विद्युत ऊर्जेत रूपांतरित होते.","रासायनिक"],
+    ["सहसंबंध ओळखा : तांब्याची तार : सुवाहक :: रबरबँड : ________","विद्युत रोधक (अवाहक)"]
+  ],
+  m1:[
+    ["विद्युत घटसंच (Battery) म्हणजे काय?","दोन किंवा अधिक विद्युत घटांच्या योग्य संयोगाला विद्युत घटसंच म्हणतात."],
+    ["बल्ब जळाला (Fused) याचा अर्थ काय होतो?","बल्बच्या आतील तंतू (Filament) तुटल्याने विद्युत प्रवाह खंडित झाला आहे."],
+    ["विद्युत मंडळात स्विचचे मुख्य कार्य काय आहे?","विद्युत मंडळ पूर्ण (बंद) करणे किंवा खंडित (उघडे) करणे."],
+    ["विद्युत तारांवर प्लॅस्टिकचे आवरण का दिलेले असते?","प्लॅस्टिक हे विद्युत रोधक असल्याने विजेचा धक्का बसू नये म्हणून."]
+  ],
+  m2:[
+    ["विद्युत वाहक आणि विद्युत रोधक यांतील फरक उदाहरणासह लिहा.","ज्या पदार्थांतून विद्युत प्रवाह सहज वाहतो त्यांना विद्युत वाहक म्हणतात (उदा. तांबे, लोखंड, ग्रॅफाइट). ज्या पदार्थांतून विद्युत प्रवाह वाहत नाही त्यांना विद्युत रोधक म्हणतात (उदा. रबर, प्लॅस्टिक, कोरडे लाकूड)."],
+    ["बंद मंडळ आणि उघडे मंडळ यांतील फरक सांगा.","बंद मंडळात स्विच ON असल्याने विद्युत प्रवाहाचा मार्ग अखंड पूर्ण असतो व बल्ब उजळतो. उघड्या मंडळात स्विच OFF असल्याने मार्ग खंडित असतो व बल्ब उजळत नाही."],
+    ["ओल्या हातांनी विद्युत स्विच किंवा उपकरणांना स्पर्श का करू नये?","पाणी व मानवी शरीर हे विजेचे चांगले सुवाहक असल्याने ओल्या हातांनी स्पर्श केल्यास तीव्र विजेचा धक्का (Shock) बसू शकतो."]
+  ],
+  m3:[
+    ["विद्युत घटसंच तयार करताना घट कसे जोडावेत? सूरजने दोन घट जोडूनही बल्ब उजळत नसल्याची 2 संभाव्य कारणे लिहा.","घटसंच तयार करताना एका घटाचे धन (+) टोक दुसऱ्या घटाच्या ऋण (-) टोकाशी जोडावे. बल्ब न उजळण्याची कारणे: 1) घटांची चुकीची जोडणी (धन-धन किंवा ऋण-ऋण जोडणे). 2) बल्बचा तंतू तुटलेला (Fused) असणे किंवा जोडणी सैल असणे."],
+    ["साध्या विद्युत परीक्षकाचा (Conduction Tester) वापर करून एखादी वस्तू सुवाहक आहे की रोधक हे कसे ठरवाल?","विद्युत घट, बल्ब व तारा जोडून परीक्षक तयार करा. दोन मोकळ्या टोकांमध्ये दिलेली वस्तू ठेवा. बल्ब उजळल्यास ती वस्तू विद्युत सुवाहक आहे आणि न उजळल्यास ती विद्युत रोधक आहे."],
+    ["विद्युत घट, विद्युत बल्ब आणि स्विच (ON स्थिती) यांची प्रमाण चिन्हे काढून त्यांच्या कार्याचे वर्णन करा.","विद्युत घट (ऊर्जेचा स्रोत – लांब रेषा धन, आखूड जाड रेषा ऋण), बल्ब (विद्युत ऊर्जेचे प्रकाशात रूपांतर), स्विच (मंडळ चालू/बंद करणारे साधन)."]
+  ],
+  m4:[
+    ["साधे बंद विद्युत मंडळ तयार करण्यासाठी लागणाऱ्या 4 प्रमुख घटकांची नावे सांगून त्यांची कार्ये स्पष्ट करा व घरात वीज वापरताना पाळावयाचे 2 सुरक्षा नियम लिहा.","1) विद्युत घट: विद्युत ऊर्जेचा स्रोत. 2) जोडणीच्या तारा: विद्युत प्रवाह वाहून नेणे. 3) स्विच: प्रवाह चालू किंवा बंद करणे. 4) बल्ब: प्रकाश देणारे उपकरण. सुरक्षा नियम: (i) ओल्या हातांनी स्विचला स्पर्श करू नये. (ii) खराब किंवा उघड्या तारा वापरू नयेत."]
+  ]
+},
+"4":{
+  part:"p1", title:"धातू आणि अधातूंचे जग",
+  mcq:[
+    ["द्रव अवस्थेत आढळणारा धातू कोणता?",["तांबे","लोखंड","पारा","ॲल्युमिनियम"],"C) पारा"],
+    ["पदार्थाला ओढून पातळ तारेत रूपांतरित करण्याच्या गुणधर्माला काय म्हणतात?",["वर्धनीयता","तन्यता (Ductility)","नादमयता","क्षरण"],"B) तन्यता (Ductility)"],
+    ["पाण्यात साठवून ठेवला जाणारा अधातू कोणता?",["सोडियम","पोटॅशियम","गंधक","फॉस्फरस"],"D) फॉस्फरस"],
+    ["रॉकेलमध्ये साठवून ठेवला जाणारा धातू कोणता?",["सोडियम","तांबे","स्फरद","गंधक"],"A) सोडियम"],
+    ["विद्युत वहन करणारा अधातू कोणता?",["हिरा","गंधक","ग्रॅफाइट","फॉस्फरस"],"C) ग्रॅफाइट"],
+    ["लोखंडावर जस्ताचा पातळ थर देण्याच्या प्रक्रियेला काय म्हणतात?",["ज्वलन","गॅल्व्हनायझेशन","क्षरण","उदासिनीकरण"],"B) गॅल्व्हनायझेशन"],
+    ["अधातू ऑक्सिजनसोबत अभिक्रिया करून तयार होणाऱ्या ऑक्साइडचे स्वरूप कसे असते?",["आम्लधर्मी","आम्लारीधर्मी","उदासीन","यापैकी नाही"],"A) आम्लधर्मी"]
+  ],
+  obj:[
+    ["रिकामी जागा भरा : मॅग्नेशियमची पट्टी हवेत जाळल्यास ________ तयार होते.","मॅग्नेशियम ऑक्साइड"],
+    ["रिकामी जागा भरा : सुरीने सहज कापता येण्याइतका मऊ धातू ________ आहे.","सोडियम (किंवा पोटॅशियम)"],
+    ["रिकामी जागा भरा : धातू आम्लासोबत क्रिया करून ________ वायू मुक्त करतात.","हायड्रोजन"],
+    ["चूक की बरोबर ते लिहा : कोळशाला ओढून पातळ तारेत रूपांतरित करता येते.","चूक (कोळसा ठिसूळ अधातू आहे)."],
+    ["जोडी जुळवा : (1) सोने  (2) पारा","(1) दागिने  (2) तापमापक"]
+  ],
+  m1:[
+    ["चकाकी असणाऱ्या एका अधातूचे नाव सांगा.","आयोडीन (किंवा हिरा)."],
+    ["फॉस्फरस पाण्यात का साठवला जातो?","फॉस्फरस अत्यंत क्रियाशील असून हवेच्या संपर्कात येताच पेट घेतो, म्हणून तो पाण्यात साठवतात."],
+    ["मानवाने शोधलेला पहिला धातू कोणता?","तांबे."],
+    ["जंतुनाशक (Antiseptic) म्हणून कोणता अधातू वापरला जातो?","आयोडीन (किंवा क्लोरीन)."]
+  ],
+  m2:[
+    ["वर्धनीयता (Malleability) आणि तन्यता (Ductility) यांतील फरक उदाहरणासह लिहा.","धातूला ठोकून पातळ पत्र्यात रूपांतरित करण्याच्या गुणधर्माला वर्धनीयता म्हणतात (उदा. ॲल्युमिनियम फॉइल). धातूला ओढून लांब तारेत रूपांतरित करण्याच्या गुणधर्माला तन्यता म्हणतात (उदा. तांब्याची तार)."],
+    ["सोडियम व पोटॅशियम हे धातू रॉकेलमध्ये का साठवले जातात?","सोडियम व पोटॅशियम अत्यंत क्रियाशील धातू आहेत; ते हवा व पाण्याच्या संपर्कात आल्यास तीव्र अभिक्रिया होऊन आग लागते, म्हणून ते रॉकेलमध्ये ठेवतात."],
+    ["मिश्रधातू म्हणजे काय? पोलाद (Steel) मध्ये कोणते घटक असतात?","दोन किंवा अधिक धातू किंवा धातू व अधातू यांच्या एकजिनसी मिश्रणाला मिश्रधातू म्हणतात. पोलादामध्ये लोखंड व कार्बन (आणि क्रोमियम/निकेल) असते."]
+  ],
+  m3:[
+    ["मॅग्नेशियमची पट्टी जाळण्याचा प्रयोग वर्णन करा आणि त्याचे रासायनिक समीकरण लिहा.","चिमट्याने मॅग्नेशियमची पट्टी धरून ज्योतीवर जाळल्यास ती तेजस्वी पांढऱ्या प्रकाशाने जळते व पांढरी राख (मॅग्नेशियम ऑक्साइड) तयार होते. समीकरण: 2Mg + O2 -> 2MgO. ही राख पाण्यात विरघळवल्यास मॅग्नेशियम हायड्रॉक्साइड तयार होते जे लाल लिटमस निळा करते."],
+    ["धातू व अधातूंच्या भौतिक गुणधर्मांतील तीन प्रमुख फरक लिहा.","1) धातूंना चकाकी असते, अधातूंना चकाकी नसते. 2) धातू वर्धनीय, तन्य व नादमय असतात; अधातू ठिसूळ असतात. 3) धातू उष्णता व विजेचे सुवाहक असतात; अधातू सामान्यतः अवाहक असतात."],
+    ["क्षरण (Corrosion) म्हणजे काय? लोखंडाचे गंजणे रोखण्यासाठी कोणत्या पद्धती वापरतात?","हवा, आर्द्रता व आम्लामुळे धातूच्या पृष्ठभागाची होणारी हळूहळू झीज म्हणजे क्षरण. उपाय: रंग लावणे, तेल किंवा ग्रीस लावणे, गॅल्व्हनायझेशन (जस्ताचा लेप देणे) आणि मिश्रधातू बनविणे."]
+  ],
+  m4:[
+    ["ऑक्सिजनची मॅग्नेशियम (धातू) आणि गंधक (अधातू) यांच्यासोबत अभिक्रिया झाल्यास काय घडते? तयार होणाऱ्या ऑक्साइड्सचे स्वरूप लिटमस चाचणीने कसे ओळखाल?","मॅग्नेशियम हवेत जळून मॅग्नेशियम ऑक्साइड तयार होते, जे पाण्यात विरघळल्यावर मॅग्नेशियम हायड्रॉक्साइड बनते व लाल लिटमस निळा करते (अल्कलीधर्मी). गंधक हवेत जळून सल्फर डाय-ऑक्साइड तयार होते, जे पाण्यात विरघळल्यावर सल्फ्युरस आम्ल बनते व निळा लिटमस लाल करते (आम्लधर्मी)."]
+  ]
+},
+"5":{
+  part:"p1", title:"आपल्या सभोवतालचे बदल: भौतिक आणि रासायनिक",
+  mcq:[
+    ["खालीलपैकी भौतिक बदलाचे योग्य उदाहरण कोणते?",["दूध नासणे","बर्फ वितळून पाणी होणे","कागद जळणे","लोखंडाला गंज चढणे"],"B) बर्फ वितळून पाणी होणे"],
+    ["लोखंडी खिळा कॉपर सल्फेट (मोरचूद) च्या द्रावणात ठेवल्यास द्रावणाचा रंग निळ्यावरून कोणत्या रंगात बदलतो?",["लाल","पिवळा","हिरवा","पांढरा"],"C) हिरवा"],
+    ["कार्बन डाय-ऑक्साइड वायू चुन्याच्या निवळीतून सोडल्यास निवळी दुधी पांढरी होते कारण ________ तयार होते.",["कॅल्शियम कार्बोनेट","कॅल्शियम हायड्रॉक्साइड","कॅल्शियम सल्फेट","कार्बोनिक आम्ल"],"A) कॅल्शियम कार्बोनेट"],
+    ["लोखंडाला गंज चढण्यासाठी कोणते घटक आवश्यक असतात?",["फक्त ऑक्सिजन","फक्त पाणी/आर्द्रता","ऑक्सिजन आणि पाणी (आर्द्रता) दोन्ही","कार्बन डाय-ऑक्साइड व नायट्रोजन"],"C) ऑक्सिजन आणि पाणी (आर्द्रता) दोन्ही"],
+    ["संपृक्त द्रावणातून शुद्ध स्फटिक मिळविण्याची प्रक्रिया (स्फटिकीकरण) कोणत्या प्रकारचा बदल आहे?",["रासायनिक बदल","भौतिक बदल","जैविक बदल","कायमस्वरूपी बदल"],"B) भौतिक बदल"],
+    ["प्रकाश संश्लेषणाची प्रक्रिया हा ________ बदल आहे.",["भौतिक","रासायनिक","यांत्रिक","तात्पुरता"],"B) रासायनिक"]
+  ],
+  obj:[
+    ["रिकामी जागा भरा : ज्या बदलात कोणताही नवीन पदार्थ तयार होत नाही, त्याला ________ बदल म्हणतात.","भौतिक"],
+    ["रिकामी जागा भरा : बेकिंग सोडा लिंबाच्या रसात टाकल्यास ________ वायू बाहेर पडून बुडबुडे तयार होतात.","कार्बन डाय-ऑक्साइड"],
+    ["रिकामी जागा भरा : वातावरणातील ओझोन थर सूर्यापासून येणाऱ्या हानिकारक ________ किरणांचे शोषण करतो.","अतिनील (UV)"],
+    ["सहसंबंध ओळखा : कॉपर सल्फेट द्रावण : निळा रंग :: फेरस सल्फेट द्रावण : ________","हिरवा रंग"]
+  ],
+  m1:[
+    ["भौतिक गुणधर्म म्हणजे काय?","पदार्थाचा आकार, आकारमान, रंग व अवस्था यांसारख्या गुणधर्मांना भौतिक गुणधर्म म्हणतात."],
+    ["कापलेले सफरचंद थोड्या वेळाने हवेच्या संपर्कात तपकिरी का होते?","हवेतील ऑक्सिजनशी रासायनिक अभिक्रिया होऊन नवीन पदार्थ तयार झाल्यामुळे."],
+    ["स्फटिकीकरण म्हणजे काय?","एखाद्या संपृक्त द्रावणातून त्या पदार्थाचे मोठे व शुद्ध स्फटिक मिळविण्याच्या प्रक्रियेला स्फटिकीकरण म्हणतात."],
+    ["लोखंडाच्या गंजाचे रासायनिक नाव काय आहे?","जलयुक्त लोह ऑक्साइड (Fe2O3·xH2O)."]
+  ],
+  m2:[
+    ["मेणबत्ती जळताना भौतिक व रासायनिक असे दोन्ही बदल कसे घडतात ते स्पष्ट करा.","उष्णतेमुळे घन मेण वितळून द्रव मेण होणे हा भौतिक बदल आहे; तर मेणाचे ऑक्सिजनच्या उपस्थितीत ज्वलन होऊन प्रकाश, उष्णता व CO2 तयार होणे हा रासायनिक बदल आहे."],
+    ["किनारपट्टीच्या भागात लोखंडी वस्तूंना वाळवंटी भागापेक्षा गंज लवकर का चढतो?","किनारपट्टीच्या हवेत आर्द्रता (पाण्याची वाफ) व क्षाराचे प्रमाण खूप जास्त असते, ज्यामुळे गंजण्याची क्रिया वेगवान होते; वाळवंटात हवा कोरडी असते."],
+    ["लाकूड कापणे आणि लाकूड जाळणे हे दोन वेगवेगळ्या प्रकारचे बदल का आहेत?","लाकूड कापल्याने फक्त आकार बदलतो व नवीन पदार्थ बनत नाही (भौतिक बदल); तर लाकूड जाळल्याने राख, धूर व CO2 हे नवीन पदार्थ तयार होतात (रासायनिक बदल)."]
+  ],
+  m3:[
+    ["भौतिक बदल आणि रासायनिक बदल यांतील तीन मुख्य फरक लिहा.","1) भौतिक बदलात नवीन पदार्थ तयार होत नाही; रासायनिक बदलात नवीन गुणधर्मांचा पदार्थ तयार होतो. 2) भौतिक बदल बहुधा उलट करता येतात; रासायनिक बदल सहसा कायमस्वरूपी असतात. 3) भौतिक बदलात फक्त आकार/अवस्था बदलते; रासायनिक बदलात रासायनिक रचना बदलते."],
+    ["लोखंडी खिळा कॉपर सल्फेटच्या द्रावणात ठेवल्यास होणारे दोन बदल व त्याचे समीकरण लिहा.","1) द्रावणाचा निळा रंग बदलून हिरवा (फेरस सल्फेट) होतो. 2) खिळ्यावर तांब्याचा तपकिरी थर जमा होतो. समीकरण: कॉपर सल्फेट + लोखंड -> फेरस सल्फेट + तांबे."],
+    ["चुन्याची निवळी दुधी पांढरी होण्याचा प्रयोग व त्याचे शाब्दिक समीकरण लिहा.","बेकिंग सोडा व व्हिनेगर यांच्या क्रियेतून निघालेला कार्बन डाय-ऑक्साइड वायू चुन्याच्या निवळीतून सोडल्यास अविद्राव्य कॅल्शियम कार्बोनेट तयार होऊन निवळी दुधी पांढरी होते. समीकरण: CO2 + कॅल्शियम हायड्रॉक्साइड -> कॅल्शियम कार्बोनेट + पाणी."]
+  ],
+  m4:[
+    ["खालील बदलांचे भौतिक व रासायनिक बदलांत वर्गीकरण करून प्रत्येकाचे कारण द्या: (1) दुधाचे दही होणे (2) कॉपर सल्फेटचे स्फटिकीकरण (3) फटाके फोडणे (4) नदीच्या प्रवाहामुळे खडकांची झीज होणे.","1) दुधाचे दही होणे: रासायनिक बदल (लॅक्टिक आम्ल हा नवीन पदार्थ तयार होतो). 2) स्फटिकीकरण: भौतिक बदल (फक्त शुद्ध स्फटिक मिळतात, रासायनिक रचना तीच राहते). 3) फटाके फोडणे: रासायनिक बदल (उष्णता, प्रकाश, आवाज व वायू तयार होतात). 4) खडकांची झीज: भौतिक बदल (फक्त आकार व आकारमान बदलते)."]
+  ]
+},
+"6":{
+  part:"p1", title:"किशोरावस्था: वाढ आणि विकासाचा टप्पा",
+  mcq:[
+    ["वयाच्या कोणत्या वर्षांदरम्यानच्या वाढीच्या अवस्थेला किशोरावस्था (Adolescence) म्हणतात?",["5 ते 10 वर्षे","10 ते 19 वर्षे","20 ते 30 वर्षे","1 ते 5 वर्षे"],"B) 10 ते 19 वर्षे"],
+    ["घशाच्या भागात दिसणाऱ्या फुगलेल्या स्वरयंत्राच्या रचनेला काय म्हणतात?",["अन्ननलिका","ॲडम्स ॲपल (Adam's apple)","श्वासनलिका","वायुनलिका"],"B) ॲडम्स ॲपल (Adam's apple)"],
+    ["सर्वसाधारणपणे मासिक पाळीच्या चक्राचा कालावधी किती असतो?",["10 ते 15 दिवस","28 ते 30 दिवस","40 ते 45 दिवस","7 दिवस"],"B) 28 ते 30 दिवस"],
+    ["राष्ट्रीय टोल-फ्री व्यसनमुक्ती हेल्पलाइन क्रमांक कोणता आहे?",["100","108","14446","1098"],"C) 14446"],
+    ["डिजिटल उपकरणांचा वापर करून इतरांना त्रास देण्याला काय म्हणतात?",["सायबर सुरक्षा","सायबर बुलिंग (Cyberbullying)","ऑनलाइन शिक्षण","डिजिटल साक्षरता"],"B) सायबर बुलिंग (Cyberbullying)"],
+    ["जर कोणी तुम्हाला अमली पदार्थ सेवन करण्यास भाग पाडत असेल तर काय करावे?",["वापरून पाहावे","कुतूहलापोटी सेवन करावे","ठाम नकार द्यावा (NO म्हणावे)","गप्प बसावे"],"C) ठाम नकार द्यावा (NO म्हणावे)"]
+  ],
+  obj:[
+    ["रिकामी जागा भरा : रक्त तयार होण्यास मदत करणारे मुख्य पोषकतत्त्व ________ आहे.","लोह (Iron)"],
+    ["रिकामी जागा भरा : हाडांच्या वाढीस मदत करणारे पोषकतत्त्व ________ आहे.","कॅल्शियम"],
+    ["रिकामी जागा भरा : मासिक पाळी स्वच्छतेला पाठिंबा देण्यासाठी कर्नाटक सरकारने राबवलेली योजना ________ आहे.","शुची योजना"],
+    ["रिकामी जागा भरा : व्हिटॅमिन B-12 च्या संरचनेचा अभ्यास करणाऱ्या शास्त्रज्ञाचे नाव ________ आहे.","डोरोथी हॉजकिन"],
+    ["चूक की बरोबर ते लिहा : मासिक पाळी ही एक नैसर्गिक जैविक प्रक्रिया आहे.","बरोबर."]
+  ],
+  m1:[
+    ["किशोरावस्था म्हणजे काय?","बालपण आणि प्रौढावस्था यांच्या दरम्यानचा (वयाच्या 10 ते 19 वर्षे) वाढ व विकासाचा टप्पा म्हणजे किशोरावस्था."],
+    ["दुय्यम लैंगिक वैशिष्ट्ये म्हणजे काय?","पुरुष व स्त्री यांच्यातील बाह्य फरक ओळखण्यास मदत करणारी व पौगंडावस्थेत दिसणारी वैशिष्ट्ये म्हणजे दुय्यम लैंगिक वैशिष्ट्ये."],
+    ["स्त्रियांमध्ये मासिक पाळी नैसर्गिकरीत्या कोणत्या वयात थांबते?","वयाच्या 45 ते 55 वर्षांपर्यंत थांबते."],
+    ["संप्रेरके (Hormones) म्हणजे काय?","शरीरातील वाढ, विकास, मनःस्थिती व जैविक क्रिया नियंत्रित करणारी रासायनिक द्रव्ये म्हणजे संप्रेरके."]
+  ],
+  m2:[
+    ["किशोरावस्थेत चेहऱ्यावर पुरळ (Acne/Pimples) का येतात? त्यांचे व्यवस्थापन कसे करावे?","किशोरावस्थेत त्वचेतील तेलग्रंथींचा स्राव वाढल्याने त्वचेची छिद्रे बंद होतात व पुरळ येतात. चेहरा स्वच्छ पाण्याने नियमित धुवून व पौष्टिक आहार घेऊन त्यांचे व्यवस्थापन करता येते."],
+    ["किशोरवयीन मुलींना अधिक प्रमाणात लोहाची (Iron) आवश्यकता का असते?","मासिक पाळीमुळे होणारी रक्ताची कमतरता भरून काढण्यासाठी आणि ॲनिमिया टाळण्यासाठी लोहयुक्त आहाराची (पालेभाज्या, गूळ, आवळा) गरज असते."],
+    ["अमली पदार्थांचा गैरवापर म्हणजे काय? व्यसनावर मात करण्याची पहिली पायरी कोणती?","तंबाखू, गुटखा, सिगारेट, मद्य यांसारख्या हानिकारक पदार्थांचे सेवन करणे म्हणजे अमली पदार्थांचा गैरवापर. कुटुंब, शिक्षक किंवा मित्रांची मदत घेणे व 'नाही' म्हणणे ही पहिली पायरी आहे."]
+  ],
+  m3:[
+    ["किशोरावस्थेत शरीरात कोणकोणते प्रमुख शारीरिक बदल होतात ते लिहा.","1) उंची व वजनात झपाट्याने वाढ होते. 2) मुलांमध्ये खांदे रुंद होतात, ॲडम्स ॲपल वाढल्याने आवाज घोगरा होतो व दाढी-मिशा येतात. 3) मुलींमध्ये मासिक पाळीचे चक्र सुरू होते. 4) त्वचेत तेलस्राव वाढतो."] ,
+    ["सायबर बुलिंग म्हणजे काय? त्यापासून वाचण्यासाठी कोणती पावले उचलावीत?","मोबाईल, इंटरनेट किंवा सोशल मीडियाद्वारे इतरांना धमकावणे किंवा त्रास देणे म्हणजे सायबर बुलिंग. उपाय: अनोळखी व्यक्तींना वैयक्तिक माहिती देऊ नये, त्रास देणाऱ्यांना ब्लॉक करावे आणि त्वरित पालक किंवा शिक्षकांना कळवावे."],
+    ["मासिक पाळीबद्दलचे गैरसमज कोणते आहेत व ते कसे दूर करता येतील?","मासिक पाळी अशुद्ध मानणे किंवा मुलींना विविध कामांपासून दूर ठेवणे हे चुकीचे गैरसमज आहेत. वैज्ञानिक शिक्षण, जागरूकता व स्वच्छतेच्या योग्य सोयींद्वारे हे गैरसमज दूर करता येतात."]
+  ],
+  m4:[
+    ["किशोरावस्थेतील निरोगी वाढीसाठी संतुलित आहार, वैयक्तिक स्वच्छता आणि नियमित व्यायामाचे महत्त्व सविस्तर स्पष्ट करा.","किशोरावस्था हा झपाट्याने वाढीचा काळ असल्याने प्रथिने, लोह, कॅल्शियम व जीवनसत्त्वे असलेला संतुलित आहार आवश्यक आहे. घाम व तेलग्रंथी सक्रिय झाल्याने दररोज आंघोळ व मासिक पाळीतील स्वच्छता संसर्ग टाळते. तसेच नियमित व्यायाम व मैदानी खेळांमुळे शरीर सुदृढ राहते आणि मानसिक ताण कमी होतो."]
+  ]
+},
+"7":{
+  part:"p2", title:"निसर्गातील उष्णतेचे संक्रमण",
+  mcq:[
+    ["घन पदार्थांमध्ये (उदा. धातूचा चमचा) उष्णता संक्रमणाचा मुख्य प्रकार कोणता आहे?",["अभिसरण","वहन (Conduction)","उत्सर्जन (Radiation)","सांद्रीभवन"],"B) वहन (Conduction)"],
+    ["द्रव आणि वायू पदार्थांमध्ये उष्णतेचे संक्रमण मुख्यतः कोणत्या पद्धतीने होते?",["वहन","अभिसरण (Convection)","उत्सर्जन","सांद्रीभवन"],"B) अभिसरण (Convection)"],
+    ["सूर्यापासून पृथ्वीपर्यंत उष्णता कोणत्या पद्धतीने पोहोचते?",["उत्सर्जन (Radiation)","अभिसरण","वहन","गोठण"],"A) उत्सर्जन (Radiation)"],
+    ["दिवसा समुद्राकडून जमिनीकडे वाहणाऱ्या थंड वाऱ्याला काय म्हणतात?",["भू-वारा (मतलई वारा)","समुद्र वारा (खारा वारा)","बाष्पीभवन","उत्सर्जन"],"B) समुद्र वारा (खारा वारा)"],
+    ["खालीलपैकी कोणता पदार्थ उष्णतेचा सुवाहक नाही?",["तांबे","ॲल्युमिनियम","प्लॅस्टिक","लोखंड"],"C) प्लॅस्टिक"],
+    ["हिवाळ्यात काळे किंवा गडद रंगाचे कपडे वापरण्याची शिफारस का केली जाते?",["ते उष्णता उत्सर्जित करतात","ते अधिक उष्णता शोषून घेतात","ते उष्णता अडवत नाहीत","ते प्रकाश परावर्तित करतात"],"B) ते अधिक उष्णता शोषून घेतात"]
+  ],
+  obj:[
+    ["रिकामी जागा भरा : उष्णता नेहमी ________ तापमानाच्या वस्तूकडून ________ तापमानाच्या वस्तूकडे वाहते.","जास्त, कमी"],
+    ["रिकामी जागा भरा : रात्री जमिनीकडून समुद्राकडे वाहणाऱ्या थंड वाऱ्याला ________ म्हणतात.","भू-वारा (जमिनी वारा / मतलई वारा)"],
+    ["चूक की बरोबर ते लिहा : अभिसरणाद्वारे उष्णतेचे संक्रमण कणांच्या प्रत्यक्ष हालचालीमुळे होते.","बरोबर."],
+    ["चूक की बरोबर ते लिहा : चिकणमातीच्या जमिनीत पाण्याचे झिरपण्याचे प्रमाण वालुकामय जमिनीपेक्षा जास्त असते.","चूक (वालुकामय जमिनीत पाणी जलद झिरपते)."]
+  ],
+  m1:[
+    ["उष्णतेचे वहन म्हणजे काय?","वस्तूच्या गरम भागापासून थंड भागाकडे कण न हलता होणाऱ्या उष्णतेच्या प्रवाहाला वहन म्हणतात."],
+    ["उष्णता संक्रमणाच्या कोणत्या पद्धतीसाठी माध्यमाची आवश्यकता नसते?","उत्सर्जन / प्रारण (Radiation) पद्धतीसाठी."],
+    ["माठात ठेवलेले पाणी थंड राहण्यास कोणती प्रक्रिया कारणीभूत असते?","माठाच्या सूक्ष्म छिद्रांतून होणारे पाण्याचे बाष्पीभवन."],
+    ["स्वयंपाकाच्या भांड्यांचे दांडे प्लॅस्टिक किंवा लाकडाचे का बनवितात?","कारण लाकूड व प्लॅस्टिक उष्णतेचे दुर्वाहक असल्याने हात भाजत नाही."]
+  ],
+  m2:[
+    ["उष्णतेचे दोन सुवाहक आणि दोन दुर्वाहक पदार्थांची उदाहरणे द्या.","सुवाहक: तांबे, लोखंड, ॲल्युमिनियम. दुर्वाहक: लाकूड, प्लॅस्टिक, काच, हवा."],
+    ["हिवाळ्यात एका जाड ब्लँकेटपेक्षा एकावर एक दोन पातळ ब्लँकेट का अधिक उबदार वाटतात?","दोन पातळ ब्लँकेटच्या मध्ये हवेचा थर अडकतो; हवा उष्णतेची दुर्वाहक असल्याने शरीरातील ऊब बाहेर जाऊ देत नाही."],
+    ["अंतःस्रवण (Infiltration) म्हणजे काय?","जमिनीच्या पृष्ठभागावरील पावसाचे पाणी माती व खडकांमधील मोकळ्या जागांतून जमिनीखाली झिरपण्याच्या क्रियेला अंतःस्रवण म्हणतात."]
+  ],
+  m3:[
+    ["समुद्रवारा (खारे वारे) आणि भूवारा (मतलई वारे) यांच्यातील फरक स्पष्ट करा.","दिवसा जमीन लवकर तापते; तेथील गरम हवा वर गेल्याने समुद्रावरील थंड हवा जमिनीकडे वाहते, तिला समुद्रवारा म्हणतात. रात्री जमीन लवकर थंड होते व समुद्रावरील गरम हवा वर गेल्याने जमिनीवरील थंड हवा समुद्राकडे वाहते, तिला भूवारा म्हणतात."],
+    ["अतिशय उष्ण प्रदेशातील घरांच्या बाहेरील भिंती बांधण्यासाठी पोकळ विटांचा वापर का केला जातो?","पोकळ विटांमध्ये हवा अडकलेली असते. हवा उष्णतेची मंदवाहक (रोधक) असल्याने उन्हाळ्यात बाहेरील उष्णता घरात येत नाही व घर थंड राहते."],
+    ["उन्हाळ्यात पांढरे/फिकट रंगाचे आणि हिवाळ्यात गडद रंगाचे कपडे का वापरतात?","पांढरे व फिकट रंगाचे कपडे सूर्याची बहुतांश उष्णता परावर्तित करतात, त्यामुळे उन्हाळ्यात थंड वाटते. गडद रंगाचे कपडे अधिक उष्णता शोषून घेतात, त्यामुळे हिवाळ्यात ऊब मिळते."]
+  ],
+  m4:[
+    ["उष्णता संक्रमणाच्या 3 प्रमुख पद्धतींची (वहन, अभिसरण, उत्सर्जन) उदाहरणासह तुलना करा व जलधारी थर (Aquifers) कसे तयार होतात ते लिहा.","1) वहन: घन पदार्थांत कण स्थिर राहून (उदा. धातूची पट्टी तापणे). 2) अभिसरण: द्रव व वायूत कणांच्या प्रत्यक्ष हालचालीने (उदा. पाणी तापणे, वारे). 3) उत्सर्जन: माध्यमाशिवाय (उदा. सूर्याची उष्णता). पावसाचे पाणी जमिनीत झिरपून खालील सछिद्र खडकांच्या मोकळ्या जागांत साठते, त्यास जलधारी थर म्हणतात."]
+  ]
+},
+"8":{
+  part:"p2", title:"काळ आणि गतीचे मापन",
+  mcq:[
+    ["वेगाचे आंतरराष्ट्रीय (SI) एकक कोणते आहे?",["km/h","m/s","m/min","km/min"],"B) m/s"],
+    ["वेळेचे मूलभूत (SI) एकक कोणते आहे?",["तास","मिनिट","सेकंद (s)","दिवस"],"C) सेकंद (s)"],
+    ["वाहनांनी कापलेले एकूण अंतर मोजण्यासाठी वापरले जाणारे उपकरण कोणते?",["स्पीडोमीटर","ओडोमीटर","थर्मामीटर","बॅरोमीटर"],"B) ओडोमीटर"],
+    ["साध्या लंबकाला 1 दोलन पूर्ण करण्यासाठी लागणाऱ्या वेळेला काय म्हणतात?",["वेग","दोलनकाळ / आवर्तकाळ (Time Period)","अंतर","रेषीय गती"],"B) दोलनकाळ / आवर्तकाळ (Time Period)"],
+    ["अंतर शोधण्यासाठी योग्य सूत्र कोणते आहे?",["अंतर = वेग × वेळ","अंतर = वेग ÷ वेळ","अंतर = वेळ ÷ वेग","अंतर = वेग + वेळ"],"A) अंतर = वेग × वेळ"],
+    ["एक रेल्वेगाडी 240 km अंतर कापण्यासाठी 4 तास घेते, तर तिचा वेग किती?",["40 km/h","50 km/h","60 km/h","80 km/h"],"C) 60 km/h"],
+    ["जयपूर येथील जगातील सर्वात मोठ्या दगडी सूर्यतबकडीची (सम्राट यंत्र) उंची किती आहे?",["270 m","2,700 m","27 m","7 m"],"C) 27 m"]
+  ],
+  obj:[
+    ["रिकामी जागा भरा : वाहनाचा वेग km/h मध्ये थेट दाखविणारे उपकरण ________ आहे.","स्पीडोमीटर"],
+    ["रिकामी जागा भरा : साध्या लंबकाच्या धातूच्या गोळ्याला ________ म्हणतात.","बॉब (गोल)"],
+    ["चूक की बरोबर ते लिहा : एकसमान गतीमधील वस्तूचा अंतर-वेळ आलेख सरळ रेषा असतो.","बरोबर."],
+    ["चूक की बरोबर ते लिहा : वेळेचे SI एकक तास आहे.","चूक (वेळेचे SI एकक सेकंद आहे)."]
+  ],
+  m1:[
+    ["वेग म्हणजे काय?","एकक वेळेत एखाद्या वस्तूने कापलेल्या अंतराला त्या वस्तूचा वेग म्हणतात."],
+    ["एकसमान रेषीय गती म्हणजे काय?","एका सरळ रेषेत स्थिर वेगाने (समान वेळेत समान अंतर) जाणाऱ्या वस्तूच्या गतीला एकसमान रेषीय गती म्हणतात."],
+    ["नियतकालिक / आवर्ती गतीचे एक उदाहरण द्या.","साध्या लंबकाची गती / घड्याळाच्या काट्याची गती."],
+    ["साध्या लंबकाचा आवर्तकाळ कोणत्या घटकावर अवलंबून असतो?","लंबकाच्या दोरीच्या लांबीवर अवलंबून असतो (गोलाच्या वस्तुमानावर नाही)."]
+  ],
+  m2:[
+    ["स्पीडोमीटर आणि ओडोमीटरमधील फरक सांगा.","स्पीडोमीटर वाहनाचा त्या क्षणाचा वेग km/h मध्ये दर्शवितो; तर ओडोमीटर वाहनाने प्रवास केलेले एकूण अंतर किलोमीटरमध्ये मोजतो."],
+    ["प्राचीन काळी वेळ मोजण्यासाठी वापरल्या जाणाऱ्या तीन साधनांची नावे सांगा.","सूर्यतबकडी, पाण्याचे घड्याळ (घटिका यंत्र), वालुकापात्र आणि मेणबत्तीचे घड्याळ."],
+    ["एक कार 10 सेकंदात 150 मीटर अंतर कापते. तिचा वेग m/s आणि km/h मध्ये काढा.","वेग = 150 / 10 = 15 m/s. km/h मध्ये वेग = 15 × (18/5) = 54 km/h."]
+  ],
+  m3:[
+    ["वेग, अंतर आणि वेळ यांच्यातील संबंध सांगून ती मोजण्यासाठी तीन सूत्रे लिहा.","1) वेग = एकूण अंतर / एकूण वेळ. 2) अंतर = वेग × वेळ. 3) वेळ = अंतर / वेग."],
+    ["एकसमान गती आणि असमान गती यांतील फरक उदाहरणासह स्पष्ट करा.","वस्तू समान वेळेत समान अंतर कापत असेल तर ती एकसमान गती (उदा. रिकाम्या महामार्गावर स्थिर वेगाने जाणारी कार). समान वेळेत असमान अंतर कापत असेल तर ती असमान गती (उदा. शहरातील रहदारीतील कार)."],
+    ["एक शाळकरी मुलगी 2 m/s वेगाने सायकल चालवत 15 मिनिटांत शाळेत पोहोचते, तर तिच्या घरापासून शाळेचे अंतर किती?","वेळ = 15 × 60 = 900 सेकंद. अंतर = वेग × वेळ = 2 × 900 = 1,800 मीटर = 1.8 km."]
+  ],
+  m4:[
+    ["'घटिका यंत्र' कसे कार्य करत असे? तसेच एक कार 40 km/h वेगाने 15 मिनिटे व नंतर 60 km/h वेगाने 15 मिनिटे प्रवास करते, तर कारने कापलेले एकूण अंतर काढा.","घटिका यंत्रात तळाला बारीक छिद्र असलेली वाटी पाण्यावर तरंगत ठेवली जाई; ती 24 मिनिटांत भरून बुडत असे व तेव्हा ढोल किंवा शंख वाजवून वेळ जाहीर केली जाई. गणना: 15 मिनिटे = 0.25 तास. पहिले अंतर = 40 × 0.25 = 10 km; दुसरे अंतर = 60 × 0.25 = 15 km; एकूण अंतर = 10 + 15 = 25 km."]
+  ]
+},
+"9":{
+  part:"p2", title:"प्राण्यांतील जैविक क्रिया",
+  mcq:[
+    ["मानवी पचनमार्गाचा सर्वात लांब भाग कोणता आहे?",["जठर","मोठे आतडे","लहान आतडे","अन्ननलिका"],"C) लहान आतडे"],
+    ["तोंडातील लाळेमुळे अन्नातील स्टार्चचे रूपांतर कोणत्या पदार्थात होते?",["प्रथिने","साधी साखर","स्निग्ध पदार्थ","आम्ल"],"B) साधी साखर"],
+    ["श्वासोच्छवासात मध्यपटलाची (Diaphragm) भूमिका कोणती?",["हवा शुद्ध करणे","ध्वनी निर्माण करणे","श्वास घेणे व सोडणे यास मदत करणे","ऑक्सिजन शोषणे"],"C) श्वास घेणे व सोडणे यास मदत करणे"],
+    ["फुफ्फुसांमध्ये ऑक्सिजन व कार्बन डाय-ऑक्साइडची देवाणघेवाण कोणत्या भागात होते?",["श्वासनलिका","नासिका पोकळी","वायुकोश (Alveoli)","बरगड्या"],"C) वायुकोश (Alveoli)"],
+    ["मासे कोणत्या विशेष अवयवाद्वारे पाण्यात विरघळलेला ऑक्सिजन घेतात?",["फुफ्फुसे","कल्ले (Gills)","त्वचा","वायुकोश"],"B) कल्ले (Gills)"],
+    ["पक्ष्यांमध्ये अन्न दळण्यासाठी असणाऱ्या विशेष पोकळ अंगाला काय म्हणतात?",["रुमेन","गिझार्ड (Gizzard)","कल्ले","जठर"],"B) गिझार्ड (Gizzard)"]
+  ],
+  obj:[
+    ["रिकामी जागा भरा : तोंड -> ________ -> जठर -> लहान आतडे -> मोठे आतडे -> गुदद्वार.","अन्ननलिका"],
+    ["रिकामी जागा भरा : उच्छवासातील हवा चुन्याच्या निवळीतून सोडल्यास ती ________ बनते.","दुधाळ (पांढरी)"],
+    ["जोडी जुळवा : (1) गांडूळ  (2) गाय (पचन/श्वसन)","(1) ओलसर त्वचा  (2) रुमेन (रवंथ)"],
+    ["चूक की बरोबर ते लिहा : मोठ्या आतड्यात न पचलेल्या अन्नातील पाणी व क्षार शोषले जातात.","बरोबर."]
+  ],
+  m1:[
+    ["जठरातील श्लेष्म (Mucus) चे कार्य काय आहे?","जठराच्या आतील आवरणाचे आम्लापासून संरक्षण करणे."],
+    ["यकृतातून कोणता रस स्त्रवतो?","पित्तरस (Bile juice) स्त्रवतो."],
+    ["प्रौढ बेडूक कोणत्या अवयवांद्वारे श्वसन करतात?","फुफ्फुसे आणि ओलसर त्वचा या दोन्हींद्वारे."],
+    ["रवंथ करणारे दोन प्राणी सांगा.","गाय, म्हैस, शेळी, हरीण."]
+  ],
+  m2:[
+    ["चपाती किंवा भात जास्त वेळ चावल्यास गोडसर का लागतो?","चपाती व भातात स्टार्च असते; तोंडातील लाळेमुळे या स्टार्चचे साध्या साखरेत रूपांतर होते, म्हणून अन्न गोडसर लागते."],
+    ["श्वासोच्छवास आणि श्वसन यांतील फरक स्पष्ट करा.","श्वासोच्छवास ही शारीरिक क्रिया असून त्यात हवा आत घेतली व बाहेर सोडली जाते; श्वसन ही रासायनिक क्रिया असून त्यात ऑक्सिजनद्वारे ग्लुकोजचे विघटन होऊन ऊर्जा निर्माण होते."],
+    ["आपण धुळीने भरलेली हवा घेतल्यास का शिंकतो?","धुळीचे कण नासिका पोकळीला त्रास देतात; हे अनावश्यक कण वेगाने बाहेर टाकण्यासाठी शिंक येते."]
+  ],
+  m3:[
+    ["मानवातील श्वास घेण्याची आणि सोडण्याची यंत्रणा स्पष्ट करा.","श्वास आत घेताना बरगड्या वर व बाहेर सरकतात आणि मध्यपटल खाली सरकतो, त्यामुळे छातीची पोकळी वाढून हवा फुफ्फुसांत भरते. श्वास सोडताना बरगड्या खाली व आत येतात आणि मध्यपटल वर सरकून हवा बाहेर ढकलली जाते."],
+    ["लहान आतडे आणि मोठे आतडे यांची पचनक्रियेतील कार्ये स्पष्ट करा.","लहान आतड्यात पित्तरस, स्वादुपिंड रस व आतड्याच्या रसाने अन्नाचे पूर्ण पचन होऊन पोषकद्रव्ये रक्तात शोषली जातात. मोठ्या आतड्यात पाणी व क्षार शोषून मल तयार केला जातो."],
+    ["पेशीय श्वसनाचे शाब्दिक समीकरण लिहून रक्ताभिसरण संस्थेचे कार्य सांगा.","ग्लुकोज + ऑक्सिजन -> कार्बन डाय-ऑक्साइड + पाणी + ऊर्जा. रक्ताभिसरण संस्था (हृदय, रक्त व रक्तवाहिन्या) ऑक्सिजन व पोषकद्रव्ये शरीराच्या सर्व भागांपर्यंत पोहोचविते."]
+  ],
+  m4:[
+    ["मानवी पचनसंस्थेचे प्रमुख अवयव आणि त्यांची कार्ये क्रमाने सविस्तर स्पष्ट करा.","1) तोंड: दातांनी अन्न बारीक करणे व लाळेने स्टार्चचे साखरेत रूपांतर. 2) अन्ननलिका: अन्न जठरात नेणे. 3) जठर: पाचक रस, आम्ल व श्लेष्म यांच्या सहाय्याने प्रथिनांचे अर्धवट पचन व जिवाणू नाश. 4) लहान आतडे: यकृत व स्वादुपिंडाच्या रसाच्या मदतीने पूर्ण पचन व विकरांद्वारे शोषण. 5) मोठे आतडे: पाणी-क्षार शोषण व गुदद्वारावाटे उत्सर्जन."]
+  ]
+},
+"10":{
+  part:"p2", title:"वनस्पतींतील जैविक क्रिया",
+  mcq:[
+    ["वनस्पतींचे 'अन्ननिर्मितीचे कारखाने' असे कोणत्या भागाला म्हणतात?",["मुळे","खोड","पाने","फुले"],"C) पाने"],
+    ["पानांमधील स्टार्च तपासण्यासाठी कोणते द्रावण वापरतात?",["चुन्याची निवळी","आयोडीन द्रावण","कॉस्टिक सोडा","अल्कोहोल"],"B) आयोडीन द्रावण"],
+    ["वनस्पतींमध्ये मुळांपासून पानांपर्यंत पाणी व खनिजांचे वहन कोणत्या नलिकांद्वारे होते?",["फ्लोएम","झायलम (जलवाहिनी)","पर्णरंध्र","हरितद्रव्य"],"B) झायलम (जलवाहिनी)"],
+    ["प्रकाश संश्लेषणादरम्यान वनस्पती कोणता वायू उत्सर्जित करतात?",["कार्बन डाय-ऑक्साइड","नायट्रोजन","ऑक्सिजन","हायड्रोजन"],"C) ऑक्सिजन"],
+    ["पानांमध्ये तयार झालेले अन्न वनस्पतीच्या सर्व भागांपर्यंत कोणत्या नलिकांद्वारे नेले जाते?",["झायलम","फ्लोएम (अन्नवाहिनी)","पर्णरंध्र","मूळकेस"],"B) फ्लोएम (अन्नवाहिनी)"],
+    ["हवेतील कार्बन डाय-ऑक्साइड शोषून घेण्यासाठी प्रयोगात कोणते रसायन वापरतात?",["आयोडीन","कॉस्टिक सोडा (सोडियम हायड्रॉक्साइड)","मीठ","साखर"],"B) कॉस्टिक सोडा (सोडियम हायड्रॉक्साइड)"]
+  ],
+  obj:[
+    ["रिकामी जागा भरा : पानांमध्ये ________ नावाचे हिरवे रंगद्रव्य असते.","क्लोरोफिल (हरितद्रव्य)"],
+    ["रिकामी जागा भरा : पानांच्या पृष्ठभागावरील वायूंची देवाणघेवाण करणाऱ्या सूक्ष्म छिद्रांना ________ म्हणतात.","पर्णरंध्र (Stomata)"],
+    ["रिकामी जागा भरा : प्राचीन भारतीय ग्रंथ ________ मध्ये वनस्पती वाढ व सेंद्रिय खतांचे वर्णन आहे.","वृक्षायुर्वेद"],
+    ["चूक की बरोबर ते लिहा : स्टार्चवर आयोडीन द्रावण टाकल्यास निळसर-काळा रंग येतो.","बरोबर."]
+  ],
+  m1:[
+    ["प्रकाश संश्लेषण म्हणजे काय?","सूर्यप्रकाश व हरितद्रव्याच्या उपस्थितीत वनस्पती पाणी व CO2 पासून अन्न (ग्लुकोज) तयार करतात, त्या क्रियेला प्रकाश संश्लेषण म्हणतात."],
+    ["प्रकाश संश्लेषणाचे शाब्दिक समीकरण लिहा.","कार्बन डाय-ऑक्साइड + पाणी --(सूर्यप्रकाश / हरितद्रव्य)--> ग्लुकोज + ऑक्सिजन."],
+    ["आयोडीन चाचणीपूर्वी पान अल्कोहोलमध्ये का उकळतात?","पानातील हिरवे हरितद्रव्य काढून रंगहीन केल्यास निळसर-काळा रंगबदल स्पष्ट दिसतो."],
+    ["वनस्पती अन्न कोणत्या स्वरूपात साठवतात?","स्टार्चच्या स्वरूपात साठवतात."]
+  ],
+  m2:[
+    ["झायलम आणि फ्लोएम यांच्या कार्यातील फरक लिहा.","झायलम नलिका मातीतील पाणी व खनिजे मुळांपासून पानांपर्यंत वाहून नेतात; तर फ्लोएम नलिका पानांत तयार झालेले अन्न वनस्पतीच्या इतर भागांपर्यंत पोहोचवितात."],
+    ["पर्णरंध्र म्हणजे काय? त्यांचे कार्य काय आहे?","पानांच्या पृष्ठभागावर (विशेषतः खालच्या बाजूला) असणाऱ्या सूक्ष्म छिद्रांना पर्णरंध्र म्हणतात. ती प्रकाश संश्लेषण व श्वसनासाठी CO2 व ऑक्सिजनची देवाणघेवाण करतात."],
+    ["लाल किंवा जांभळ्या पानांमध्ये प्रकाश संश्लेषण होते का? स्पष्ट करा.","होय, त्या पानांमध्ये हरितद्रव्यासोबत इतर रंगद्रव्ये असतात; त्यामुळे तेथेही प्रकाश संश्लेषण होऊन स्टार्च तयार होते."]
+  ],
+  m3:[
+    ["प्रकाश संश्लेषणासाठी कार्बन डाय-ऑक्साइड आवश्यक आहे हे प्रयोगाने कसे सिद्ध कराल?","स्टार्चरहित केलेल्या वनस्पतीच्या पानाचा अर्धा भाग कॉस्टिक सोडा (CO2 शोषक) असलेल्या बाटलीत ठेवून रोप सूर्यप्रकाशात ठेवा. आयोडीन चाचणीत बाहेरील भाग निळसर-काळा होतो पण बाटलीतील भाग होत नाही; यावरून CO2 आवश्यक असल्याचे सिद्ध होते."],
+    ["प्रकाश संश्लेषणादरम्यान ऑक्सिजन वायू मुक्त होतो हे प्रयोगाने स्पष्ट करा.","पाणवनस्पतीवर उलटे नरसाळे व परीक्षानळी ठेवून सूर्यप्रकाशात ठेवल्यास वायूचे बुडबुडे जमा होतात. या वायूत जळती काडी नेल्यास ती अधिक तेजस्वी जळते, म्हणजेच तो वायू ऑक्सिजन आहे."],
+    ["वनस्पतीमध्ये पाण्याचे वहन झायलमद्वारे होते हे रंगीत पाण्याच्या प्रयोगाने कसे दाखवाल?","पांढऱ्या फुलाची कोवळी फांदी लाल शाईच्या पाण्यात ठेवल्यास दुसऱ्या दिवशी खोड, पाने व फुलांत लाल रंग दिसतो; यावरून झायलमद्वारे पाणी वर चढते हे सिद्ध होते."]
+  ],
+  m4:[
+    ["वनस्पतींच्या वाढीसाठी सूर्यप्रकाश व पाणी आवश्यक आहे हे कुंड्यांच्या प्रयोगाने स्पष्ट करा आणि प्रकाश संश्लेषण प्रक्रियेचे समीकरण व महत्त्व लिहा.","तीन कुंड्यांपैकी (A: सूर्यप्रकाश+पाणी, B: सूर्यप्रकाश पण पाणी नाही, C: अंधार+पाणी) केवळ कुंडी A मधील रोप उत्तम वाढते. प्रकाश संश्लेषणामुळे वनस्पती स्वतःचे अन्न (ग्लुकोज) बनवतात व सर्व सजीवांसाठी जीवनावश्यक ऑक्सिजन वायू वातावरणात सोडतात."]
+  ]
+},
+"11":{
+  part:"p2", title:"प्रकाश: सावल्या आणि प्रतिबिंब",
+  mcq:[
+    ["खालीलपैकी स्वयंप्रकाशित (Luminous) वस्तू कोणती आहे?",["चंद्र","सूर्य","आरसा","टेबल"],"B) सूर्य"],
+    ["ज्या पदार्थांमधून प्रकाश अजिबात आरपार जात नाही, त्यांना काय म्हणतात?",["पारदर्शक","अर्धपारदर्शक","अपारदर्शक","परावर्तक"],"C) अपारदर्शक"],
+    ["सावली तयार होण्यासाठी खालीलपैकी कशाची आवश्यकता असते?",["प्रकाश स्रोत","अपारदर्शक वस्तू","पडदा","वरील सर्व"],"D) वरील सर्व"],
+    ["पिनहोल कॅमेऱ्यामध्ये तयार होणारी प्रतिमा कशी असते?",["सरळ","उलटी","अस्पष्ट","नाहीशी"],"B) उलटी"],
+    ["सपाट आरशात उजवी बाजू डावी व डावी बाजू उजवी दिसण्याला काय म्हणतात?",["अपवर्तन","पार्श्व व्युत्क्रमण (Lateral Inversion)","वहन","अभिसरण"],"B) पार्श्व व्युत्क्रमण (Lateral Inversion)"],
+    ["प्रकाश नेहमी कसा प्रवास करतो?",["वाकड्या रेषेत","गोलाकार","सरळ रेषेत","नागमोडी"],"C) सरळ रेषेत"]
+  ],
+  obj:[
+    ["रिकामी जागा भरा : ज्या पदार्थांतून प्रकाश पूर्णपणे आरपार जातो त्यांना ________ पदार्थ म्हणतात.","पारदर्शक"],
+    ["रिकामी जागा भरा : चमकदार पृष्ठभागावर पडून प्रकाश परत फिरण्याच्या क्रियेला प्रकाशाचे ________ म्हणतात.","परावर्तन"],
+    ["रिकामी जागा भरा : दोन सपाट आरसे 45° कोनात बसवून तयार केलेल्या साधनाला ________ म्हणतात.","परिदर्शी (Periscope)"],
+    ["चूक की बरोबर ते लिहा : पारदर्शक वस्तूची गडद सावली पडते.","चूक (अपारदर्शक वस्तूची गडद सावली पडते)."]
+  ],
+  m1:[
+    ["स्वयंप्रकाशित वस्तूंची दोन उदाहरणे द्या.","सूर्य, तारे, पेटती मेणबत्ती, काजवा."],
+    ["अर्धपारदर्शक पदार्थांची दोन उदाहरणे लिहा.","तेल लावलेला कागद, धुके, दुधाळ काच."],
+    ["सावलीचा रंग नेहमी कोणता असतो?","वस्तूचा रंग कोणताही असो, सावली नेहमी काळी (गडद) असते."],
+    ["पिनहोल कॅमेरा कोणत्या तत्त्वावर कार्य करतो?","प्रकाश सरळ रेषेत प्रवास करतो या तत्त्वावर."]
+  ],
+  m2:[
+    ["पारदर्शक, अर्धपारदर्शक आणि अपारदर्शक पदार्थ यांतील फरक उदाहरणासह लिहा.","पारदर्शक (काच): प्रकाश पूर्ण जातो. अर्धपारदर्शक (तेलकट कागद): प्रकाश अंशतः जातो. अपारदर्शक (लाकूड): प्रकाश अजिबात जात नाही."],
+    ["सपाट आरशात तयार होणाऱ्या प्रतिमेची तीन वैशिष्ट्ये लिहा.","1) प्रतिमा सरळ व वस्तूच्या आकाराएवढी असते. 2) आरशामागे समान अंतरावर दिसते. 3) प्रतिमेत पार्श्व व्युत्क्रमण होते."],
+    ["रुग्णवाहिकेवर 'AMBULANCE' हा शब्द उलटा का लिहिलेला असतो?","पुढील वाहनाच्या आरशात पार्श्व व्युत्क्रमणामुळे तो शब्द चालकास सरळ वाचता येतो व रुग्णवाहिकेला त्वरित रस्ता देता येतो."]
+  ],
+  m3:[
+    ["प्रकाश सरळ रेषेत प्रवास करतो हे तीन पुठ्ठ्यांच्या प्रयोगाने कसे सिद्ध कराल?","मध्यभागी छिद्र पाडलेले तीन समान पुठ्ठे सरळ रेषेत ठेवून एका बाजूला मेणबत्ती पेटविल्यास दुसऱ्या बाजूने ज्योत दिसते; परंतु मधला पुठ्ठा थोडा सरकवल्यास ज्योत दिसेनाशी होते. यावरून प्रकाश सरळ रेषेत प्रवास करतो हे सिद्ध होते."],
+    ["परिदर्शी (Periscope) ची रचना आणि त्याचे दोन उपयोग लिहा.","परिदर्शीमध्ये लांब नळीच्या दोन्ही टोकांवर दोन सपाट आरसे 45° कोनात समांतर बसवलेले असतात. उपयोग: 1) पाणबुडीतून पाण्यावरील दृश्य पाहणे. 2) भिंतीपलीकडील किंवा खंदकातून बाहेरचे दृश्य पाहणे."],
+    ["सावली आणि आरशातील प्रतिबिंब यांतील तीन फरक लिहा.","1) सावली नेहमी काळी असते; प्रतिबिंब रंगीत व तपशीलवार असते. 2) सावलीसाठी पडदा लागतो; प्रतिबिंब आरशात दिसते. 3) सावली फक्त बाह्य आकार दाखवते; प्रतिबिंब सर्व तपशील दाखवते."]
+  ],
+  m4:[
+    ["प्रकाशाचे परावर्तन म्हणजे काय? दिवसाच्या वेगवेगळ्या वेळी सूर्यामुळे पडणाऱ्या सावलीच्या लांबीत कसा बदल होतो आणि पिनहोल कॅमेरा कसा कार्य करतो ते स्पष्ट करा.","चमकदार पृष्ठभागावर पडून प्रकाश परत फिरणे म्हणजे परावर्तन. सकाळी व संध्याकाळी सूर्य तिरका असल्याने सावली लांब पडते, तर दुपारी सूर्य डोक्यावर असल्याने सावली सर्वात लहान असते. पिनहोल कॅमेऱ्यात लहान छिद्रातून प्रकाश किरण सरळ रेषेत जाऊन पडद्यावर वस्तूची उलटी प्रतिमा तयार करतात."]
+  ]
+},
+"12":{
+  part:"p2", title:"पृथ्वी, चंद्र आणि सूर्य",
+  mcq:[
+    ["पृथ्वी स्वतःच्या अक्षाभोवती एक पूर्ण फेरी किती वेळात पूर्ण करते?",["12 तास","24 तास","365 दिवस","30 दिवस"],"B) 24 तास"],
+    ["पृथ्वीवर दिवस आणि रात्र कोणत्या गतीमुळे होतात?",["परिभ्रमण","परिवलन","ग्रहण","भरती-ओहोटी"],"B) परिवलन"],
+    ["सूर्यग्रहण नेहमी कोणत्या दिवशी घडू शकते?",["पौर्णिमेला","अमावस्येला","अष्टमीला","दररोज"],"B) अमावस्येला"],
+    ["चंद्रग्रहण केव्हा होते?",["चंद्र सूर्य व पृथ्वीच्या मध्ये आल्यावर","पृथ्वी सूर्य व चंद्राच्या मध्ये आल्यावर","सूर्य पृथ्वी व चंद्राच्या मध्ये आल्यावर","अमावस्येला"],"B) पृथ्वी सूर्य व चंद्राच्या मध्ये आल्यावर"],
+    ["पृथ्वी स्वतःच्या अक्षाभोवती कोणत्या दिशेने फिरते?",["पूर्वेकडून पश्चिमेकडे","पश्चिमेकडून पूर्वेकडे","उत्तरेकडून दक्षिणेकडे","दक्षिणेकडून उत्तरेकडे"],"B) पश्चिमेकडून पूर्वेकडे"],
+    ["पृथ्वीला सूर्याभोवती एक प्रदक्षिणा पूर्ण करण्यासाठी किती काळ लागतो?",["24 तास","29.5 दिवस","365 दिवस 6 तास","180 दिवस"],"C) 365 दिवस 6 तास"]
+  ],
+  obj:[
+    ["रिकामी जागा भरा : पृथ्वीच्या सूर्याभोवतीच्या फिरण्याला ________ म्हणतात.","परिभ्रमण (Revolution)"],
+    ["रिकामी जागा भरा : पृथ्वीचा अक्ष कललेला असल्यामुळे आणि परिभ्रमणामुळे पृथ्वीवर ________ निर्माण होतात.","ऋतू"],
+    ["चूक की बरोबर ते लिहा : चंद्रग्रहण नेहमी पौर्णिमेच्या रात्रीच होऊ शकते.","बरोबर."],
+    ["चूक की बरोबर ते लिहा : सूर्यग्रहण उघड्या डोळ्यांनी पाहणे सुरक्षित असते.","चूक (डोळ्यांना गंभीर इजा होऊ शकते)."]
+  ],
+  m1:[
+    ["परिवलन म्हणजे काय?","पृथ्वीचे स्वतःच्या काल्पनिक अक्षाभोवती फिरणे याला परिवलन म्हणतात."],
+    ["पृथ्वीचा एकमेव नैसर्गिक उपग्रह कोणता?","चंद्र."],
+    ["लीप वर्ष किती वर्षांनी येते व त्यात किती दिवस असतात?","दर 4 वर्षांनी येते व त्यात 366 दिवस असतात."],
+    ["सूर्यग्रहणात कोणाची सावली कोणावर पडते?","चंद्राची सावली पृथ्वीवर पडते."]
+  ],
+  m2:[
+    ["परिवलन आणि परिभ्रमण यांतील फरक स्पष्ट करा.","परिवलन म्हणजे पृथ्वीचे स्वतःच्या अक्षाभोवती फिरणे (24 तास – दिवस व रात्र होतात). परिभ्रमण म्हणजे पृथ्वीचे सूर्याभोवती फिरणे (365¼ दिवस – वर्ष पूर्ण होते व ऋतू बदलतात)."],
+    ["चंद्राच्या कला (Phases of Moon) का दिसतात?","चंद्राला स्वतःचा प्रकाश नाही; तो सूर्याचा प्रकाश परावर्तित करतो. चंद्र पृथ्वीभोवती फिरताना त्याचा प्रकाशित भाग पृथ्वीवरून वेगवेगळ्या प्रमाणात दिसतो, त्यामुळे चंद्राच्या कला दिसतात."],
+    ["सूर्यग्रहण पाहताना कोणती काळजी घ्यावी?","सूर्यग्रहण कधीही उघड्या डोळ्यांनी किंवा साध्या गॉगलने पाहू नये; प्रमाणित सौर चष्मे किंवा पिनहोल प्रक्षेपणाचा वापर करूनच पाहावे."]
+  ],
+  m3:[
+    ["पृथ्वीवर ऋतूंची निर्मिती कशी होते ते स्पष्ट करा.","पृथ्वीचा अक्ष 23.5° कोनात कललेला असून ती त्याच अवस्थेत सूर्याभोवती परिभ्रमण करते. वर्षाच्या काही काळात उत्तर गोलार्ध सूर्याकडे झुकल्याने तेथे उन्हाळा व दक्षिण गोलार्धात हिवाळा असतो; सहा महिन्यांनी याउलट स्थिती येते."],
+    ["सूर्यग्रहण आणि चंद्रग्रहण यांतील तीन प्रमुख फरक लिहा.","1) सूर्यग्रहण अमावस्येला तर चंद्रग्रहण पौर्णिमेला होते. 2) सूर्यग्रहणात चंद्र मध्यभागी तर चंद्रग्रहणात पृथ्वी मध्यभागी असते. 3) सूर्यग्रहणात चंद्राची सावली पृथ्वीवर तर चंद्रग्रहणात पृथ्वीची सावली चंद्रावर पडते."],
+    ["दर अमावस्येला सूर्यग्रहण व दर पौर्णिमेला चंद्रग्रहण का होत नाही?","पृथ्वीची सूर्याभोवतीची कक्षा आणि चंद्राची पृथ्वीभोवतीची कक्षा एकाच प्रतलात नसून त्यांत सुमारे 5° चा कोन असतो; त्यामुळे ते दर महिन्याला एकाच सरळ रेषेत येत नाहीत."]
+  ],
+  m4:[
+    ["सूर्यग्रहण आणि चंद्रग्रहण कसे घडते ते सविस्तर स्पष्ट करून या खगोलीय घटनेबद्दल वैज्ञानिक दृष्टिकोन लिहा.","जेव्हा सूर्य, चंद्र आणि पृथ्वी एका सरळ रेषेत येतात तेव्हा ग्रहणे होतात. अमावस्येला चंद्र मध्यभागी आल्यास त्याची सावली पृथ्वीवर पडून सूर्यग्रहण होते; पौर्णिमेला पृथ्वी मध्यभागी आल्यास तिची सावली चंद्रावर पडून चंद्रग्रहण होते. ही केवळ प्रकाश व सावलीची नैसर्गिक खगोलीय घटना असून त्याबद्दल अंधश्रद्धा बाळगू नये."]
+  ]
+}
+};
+
+var lessonWrap=root.querySelector("#sg7sc26Lessons"),school=root.querySelector("#sg7sc26School"),test=root.querySelector("#sg7sc26Test"),timeEl=root.querySelector("#sg7sc26Time"),statusEl=root.querySelector("#sg7sc26Status"),previewArea=root.querySelector("#sg7sc26PreviewArea"),paper=root.querySelector("#sg7sc26Paper"),btnGen=root.querySelector("#sg7sc26Generate"),btnKey=root.querySelector("#sg7sc26Key"),btnPrev=root.querySelector("#sg7sc26Preview"),btnPrint=root.querySelector("#sg7sc26Print"),btnAll=root.querySelector("#sg7sc26SelectAll");
+var current=null,paperMode="qcas",activeCat="all",selectedMarks=20;
+
+Object.keys(DB).forEach(function(k){
+  var it=DB[k];
+  var lab=document.createElement("label");
+  lab.className="sg7sc26-lesson";
+  lab.setAttribute("data-part",it.part);
+  var bdg=it.part==="p1"?'<span class="sg7sc26-badge sg7sc26-bP1">भाग 1</span>':'<span class="sg7sc26-badge sg7sc26-bP2">भाग 2</span>';
+  lab.innerHTML='<input type="checkbox" class="sg7sc26-chk" value="'+k+'"> <span>'+bdg+'प्रकरण '+k+'. '+it.title+'</span>';
+  lessonWrap.appendChild(lab);
+});
+
+var markBtns=root.querySelectorAll(".sg7sc26-markBtn");
+for(var m=0;m<markBtns.length;m++){
+  markBtns[m].addEventListener("click",function(){
+    selectedMarks=parseInt(this.getAttribute("data-marks"),10)||20;
+    for(var j=0;j<markBtns.length;j++){markBtns[j].classList.remove("sg7sc26-active");}
+    this.classList.add("sg7sc26-active");
+    if(selectedMarks===15){timeEl.value="30";}
+    else if(selectedMarks===20){timeEl.value="45";}
+    else{timeEl.value="60";}
+  });
+}
+
+var catBtns=root.querySelectorAll(".sg7sc26-catBtn");
+for(var c=0;c<catBtns.length;c++){
+  catBtns[c].addEventListener("click",function(){
+    activeCat=this.getAttribute("data-cat");
+    for(var j=0;j<catBtns.length;j++){catBtns[j].classList.remove("sg7sc26-catOn");}
+    this.classList.add("sg7sc26-catOn");
+    var items=lessonWrap.querySelectorAll(".sg7sc26-lesson");
+    for(var k=0;k<items.length;k++){
+      items[k].style.display=(activeCat==="all"||items[k].getAttribute("data-part")===activeCat)?"flex":"none";
+    }
+  });
+}
+
+function syncModeTabs(mode){
+  paperMode=mode;
+  var btns=root.querySelectorAll(".sg7sc26-tabBtn,.sg7sc26-miniTab");
+  for(var i=0;i<btns.length;i++){
+    if(btns[i].getAttribute("data-mode")===mode){btns[i].classList.add("sg7sc26-active");}
+    else{btns[i].classList.remove("sg7sc26-active");}
+  }
+  if(current){render();}
+}
+var modeBtns=root.querySelectorAll(".sg7sc26-tabBtn,.sg7sc26-miniTab");
+for(var mb=0;mb<modeBtns.length;mb++){
+  modeBtns[mb].addEventListener("click",function(){syncModeTabs(this.getAttribute("data-mode"));});
+}
+
+function esc(v){var d=document.createElement("div");d.textContent=v==null?"":String(v);return d.innerHTML;}
+function shuf(a){var x=a.slice(),i,j,t;for(i=x.length-1;i>0;i--){j=Math.floor(Math.random()*(i+1));t=x[i];x[i]=x[j];x[j]=t;}return x;}
+function checked(){return Array.prototype.slice.call(root.querySelectorAll(".sg7sc26-chk:checked")).map(function(x){return x.value;});}
+function msg(t,good){statusEl.className="sg7sc26-status "+(good?"sg7sc26-ok":"sg7sc26-warn");statusEl.textContent=t;}
+function pool(ids,type){var a=[];ids.forEach(function(id){a=a.concat(DB[id][type]||[]);});return shuf(a);}
+
+function generate(){
+  var ids=checked();
+  if(!ids.length){msg("कृपया किमान एक प्रकरण निवडा.",false);alert("कृपया किमान एक प्रकरण निवडा.");return;}
+  var targetMarks=selectedMarks;
+  var p={
+    mcq:pool(ids,"mcq"),
+    obj:pool(ids,"obj"),
+    m1:pool(ids,"m1"),
+    m2:pool(ids,"m2"),
+    m3:pool(ids,"m3"),
+    m4:pool(ids,"m4")
+  };
+
+  var blueprint={
+    15:{mcq:3,obj:2,m1:2,m2:1,m3:2,m4:0},
+    20:{mcq:4,obj:2,m1:3,m2:2,m3:1,m4:1},
+    30:{mcq:5,obj:3,m1:3,m2:3,m3:3,m4:1}
+  };
+  var bp=blueprint[targetMarks]||blueprint[20];
+
+  var wMcq=Math.min(bp.mcq,p.mcq.length);
+  var wObj=Math.min(bp.obj,p.obj.length);
+  var wM1=Math.min(bp.m1,p.m1.length);
+  var wM2=Math.min(bp.m2,p.m2.length);
+  var wM3=Math.min(bp.m3,p.m3.length);
+  var wM4=Math.min(bp.m4,p.m4.length);
+
+  var used=wMcq+wObj+wM1+wM2*2+wM3*3+wM4*4;
+  var rem=targetMarks-used;
+
+  while(rem>=4 && p.m4.length>wM4){wM4++;rem-=4;}
+  while(rem>=3 && p.m3.length>wM3){wM3++;rem-=3;}
+  while(rem>=2 && p.m2.length>wM2){wM2++;rem-=2;}
+  while(rem>=1 && p.mcq.length>wMcq){wMcq++;rem-=1;}
+  while(rem>=1 && p.m1.length>wM1){wM1++;rem-=1;}
+  while(rem>=1 && p.obj.length>wObj){wObj++;rem-=1;}
+
+  var sel={
+    mcq:p.mcq.slice(0,wMcq),
+    obj:p.obj.slice(0,wObj),
+    m1:p.m1.slice(0,wM1),
+    m2:p.m2.slice(0,wM2),
+    m3:p.m3.slice(0,wM3),
+    m4:p.m4.slice(0,wM4)
+  };
+  var totalMarks=sel.mcq.length+sel.obj.length+sel.m1.length+sel.m2.length*2+sel.m3.length*3+sel.m4.length*4;
+  var baseTest=test.value.trim()||"अध्ययन आधारित मूल्यमापन (LBA / FA)";
+  var lessonNums=ids.join(", ");
+  var lessonNames=ids.map(function(id){return "प्र. "+id+": "+DB[id].title;}).join(" | ");
+  current={
+    school:school.value.trim()||"सरकारी मराठी उच्च प्राथमिक शाळा",
+    test:baseTest+" (प्रकरण क्र.: "+lessonNums+")",
+    lessonSummary:lessonNames,
+    marks:totalMarks,
+    time:timeEl.value,
+    sel:sel
+  };
+  render();
+  previewArea.style.display="block";
+  btnKey.disabled=false;btnPrev.disabled=false;btnPrint.disabled=false;
+  btnKey.textContent="🔑 उत्तरतालिका दाखवा / लपवा";
+  msg(totalMarks+" गुणांची विज्ञान प्रश्नपत्रिका (प्रकरण क्र.: "+lessonNums+") यशस्वीरीत्या तयार झाली.",true);
+  setTimeout(function(){try{previewArea.scrollIntoView({behavior:"smooth",block:"start"});}catch(e){previewArea.scrollIntoView();}},60);
+}
+
+function render(){
+  var d=current,s=d.sel,isAns=(paperMode==="qcas"),h="",key="",qn=1;
+  paper.className="sg7sc26-sheet"+(isAns?"":" sg7sc26-qpOnly");
+  h+='<div class="sg7sc26-header">';
+  h+='<div class="sg7sc26-school">'+esc(d.school)+'</div>';
+  h+='<div class="sg7sc26-test">'+esc(d.test)+'</div>';
+  h+='<div class="sg7sc26-lessonInfo">घटक : '+esc(d.lessonSummary)+'</div>';
+  h+='<div class="sg7sc26-modeBadge">'+(isAns?"प्रश्न-कम-उत्तरपत्रिका (Question Cum Answer Sheet)":"प्रश्नपत्रिका (Question Paper)")+'</div>';
+  h+='<div class="sg7sc26-meta"><span>इयत्ता: 7 वी</span><span>विषय: विज्ञान (मराठी माध्यम)</span><span>एकूण गुण: '+d.marks+'</span><span>वेळ: '+d.time+' मिनिटे</span></div>';
+  if(isAns){
+    h+='<div class="sg7sc26-studentRow"><span>विद्यार्थ्याचे नाव: ____________________________________</span><span>हजेरी क्र.: ______</span><span>दिनांक: ___/___/20__</span></div>';
+  }
+  h+='</div>';
+
+  key='<div id="sg7sc26KeySheet" class="sg7sc26-keySheet"><div class="sg7sc26-keyTitle">उत्तरतालिका (Answer Key)</div>';
+
+  if(s.mcq.length){
+    h+='<div class="sg7sc26-sec"><div class="sg7sc26-qhead"><span>प्र. '+qn+'. योग्य पर्याय निवडून पूर्ण उत्तर लिहा.</span><span class="sg7sc26-qmarks">['+s.mcq.length+' × 1 = '+s.mcq.length+' गुण]</span></div>';
+    key+='<div class="sg7sc26-qhead"><span>प्र. '+qn+'. बहुपर्यायी उत्तरे:</span></div>';
+    s.mcq.forEach(function(x,i){
+      h+='<div class="sg7sc26-qblock"><div class="sg7sc26-q">'+(i+1)+') '+esc(x[0])+'</div><div class="sg7sc26-options">';
+      x[1].forEach(function(o,j){h+='<div>'+String.fromCharCode(65+j)+') '+esc(o)+'</div>';});
+      h+='</div>';
+      if(isAns){h+='<div class="sg7sc26-ansLine"><span>उत्तर:</span><span class="sg7sc26-line"></span></div>';}
+      h+='</div>';
+      key+='<div class="sg7sc26-keyAns">'+(i+1)+') '+esc(x[2])+'</div>';
+    });
+    h+='</div>';qn++;
+  }
+
+  if(s.obj.length){
+    h+='<div class="sg7sc26-sec"><div class="sg7sc26-qhead"><span>प्र. '+qn+'. सूचनेप्रमाणे उत्तरे लिहा (रिकाम्या जागा / चूक की बरोबर / जोड्या जुळवा / सहसंबंध).</span><span class="sg7sc26-qmarks">['+s.obj.length+' × 1 = '+s.obj.length+' गुण]</span></div>';
+    key+='<div class="sg7sc26-qhead"><span>प्र. '+qn+'. वस्तुनिष्ठ उत्तरे:</span></div>';
+    s.obj.forEach(function(x,i){
+      h+='<div class="sg7sc26-qblock"><div class="sg7sc26-q">'+(i+1)+') '+esc(x[0])+'</div>';
+      if(isAns){h+='<div class="sg7sc26-ansLine"><span>उत्तर:</span><span class="sg7sc26-line"></span></div>';}
+      h+='</div>';
+      key+='<div class="sg7sc26-keyAns">'+(i+1)+') '+esc(x[1])+'</div>';
+    });
+    h+='</div>';qn++;
+  }
+
+  if(s.m1.length){
+    h+='<div class="sg7sc26-sec"><div class="sg7sc26-qhead"><span>प्र. '+qn+'. खालील प्रश्नांची एका वाक्यात उत्तरे लिहा.</span><span class="sg7sc26-qmarks">['+s.m1.length+' × 1 = '+s.m1.length+' गुण]</span></div>';
+    key+='<div class="sg7sc26-qhead"><span>प्र. '+qn+'. एका वाक्यात उत्तरे:</span></div>';
+    s.m1.forEach(function(x,i){
+      h+='<div class="sg7sc26-qblock"><div class="sg7sc26-q">'+(i+1)+') '+esc(x[0])+'</div>';
+      if(isAns){h+='<div class="sg7sc26-ansLine"><span>उत्तर:</span><span class="sg7sc26-line"></span></div>';}
+      h+='</div>';
+      key+='<div class="sg7sc26-keyAns">'+(i+1)+') '+esc(x[1])+'</div>';
+    });
+    h+='</div>';qn++;
+  }
+
+  if(s.m2.length){
+    h+='<div class="sg7sc26-sec"><div class="sg7sc26-qhead"><span>प्र. '+qn+'. खालील प्रश्नांची दोन वाक्यांत उत्तरे लिहा / शास्त्रीय कारणे द्या.</span><span class="sg7sc26-qmarks">['+s.m2.length+' × 2 = '+(s.m2.length*2)+' गुण]</span></div>';
+    key+='<div class="sg7sc26-qhead"><span>प्र. '+qn+'. दोन गुणांची उत्तरे:</span></div>';
+    s.m2.forEach(function(x,i){
+      h+='<div class="sg7sc26-qblock"><div class="sg7sc26-q">'+(i+1)+') '+esc(x[0])+'</div>';
+      if(isAns){h+='<div class="sg7sc26-box"></div>';}
+      h+='</div>';
+      key+='<div class="sg7sc26-keyAns">'+(i+1)+') '+esc(x[1])+'</div>';
+    });
+    h+='</div>';qn++;
+  }
+
+  if(s.m3.length){
+    h+='<div class="sg7sc26-sec"><div class="sg7sc26-qhead"><span>प्र. '+qn+'. खालील प्रश्नांची तीन ते चार वाक्यांत उत्तरे लिहा / प्रयोग स्पष्ट करा.</span><span class="sg7sc26-qmarks">['+s.m3.length+' × 3 = '+(s.m3.length*3)+' गुण]</span></div>';
+    key+='<div class="sg7sc26-qhead"><span>प्र. '+qn+'. तीन गुणांची उत्तरे:</span></div>';
+    s.m3.forEach(function(x,i){
+      h+='<div class="sg7sc26-qblock"><div class="sg7sc26-q">'+(i+1)+') '+esc(x[0])+'</div>';
+      if(isAns){h+='<div class="sg7sc26-box sg7sc26-medbox"></div>';}
+      h+='</div>';
+      key+='<div class="sg7sc26-keyAns">'+(i+1)+') '+esc(x[1])+'</div>';
+    });
+    h+='</div>';qn++;
+  }
+
+  if(s.m4.length){
+    h+='<div class="sg7sc26-sec"><div class="sg7sc26-qhead"><span>प्र. '+qn+'. खालील प्रश्नांची सविस्तर उत्तरे व स्पष्टीकरण लिहा.</span><span class="sg7sc26-qmarks">['+s.m4.length+' × 4 = '+(s.m4.length*4)+' गुण]</span></div>';
+    key+='<div class="sg7sc26-qhead"><span>प्र. '+qn+'. चार गुणांची उत्तरे:</span></div>';
+    s.m4.forEach(function(x,i){
+      h+='<div class="sg7sc26-qblock"><div class="sg7sc26-q">'+(i+1)+') '+esc(x[0])+'</div>';
+      if(isAns){h+='<div class="sg7sc26-box sg7sc26-longbox"></div>';}
+      h+='</div>';
+      key+='<div class="sg7sc26-keyAns">'+(i+1)+') '+esc(x[1])+'</div>';
+    });
+    h+='</div>';
+  }
+
+  h+='<div class="sg7sc26-watermark">SmartGuruji</div>';
+  key+='</div>';
+  paper.innerHTML=h+key;
+}
+
+btnGen.addEventListener("click",function(e){e.preventDefault();generate();});
+btnAll.addEventListener("click",function(){
+  var vis=Array.prototype.slice.call(lessonWrap.querySelectorAll(".sg7sc26-lesson")).filter(function(el){return el.style.display!=="none";});
+  var allOn=vis.every(function(el){return el.querySelector(".sg7sc26-chk").checked;});
+  vis.forEach(function(el){el.querySelector(".sg7sc26-chk").checked=!allOn;});
+});
+btnKey.addEventListener("click",function(){
+  if(!current) return;
+  var s=paper.querySelector("#sg7sc26KeySheet");
+  if(!s) return;
+  var show=s.style.display!=="block";
+  s.style.display=show?"block":"none";
+  btnKey.textContent=show?"🔐 उत्तरतालिका लपवा":"🔑 उत्तरतालिका दाखवा / लपवा";
+});
+btnPrev.addEventListener("click",function(){
+  if(!current) return;
+  try{previewArea.scrollIntoView({behavior:"smooth",block:"start"});}catch(e){previewArea.scrollIntoView();}
+});
+btnPrint.addEventListener("click",function(){
+  if(!current){alert("प्रथम पेपर तयार करा.");return;}
+  var clone=paper.cloneNode(true);
+  var ks=clone.querySelector("#sg7sc26KeySheet");
+  if(ks){ks.parentNode.removeChild(ks);}
+  var pCss="@import url('https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700;800&display=swap');@page{size:A4 portrait;margin:9mm}*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}html,body{margin:0;padding:0;background:#fff;color:#000;font-family:'Mukta','Noto Sans Devanagari','Nirmala UI',Mangal,sans-serif;font-size:14.5px;line-height:1.58}.sg7sc26-sheet{width:100%;min-height:270mm;padding:10mm 11mm 16mm;background:#fff;position:relative;border:2px solid #000;outline:1px solid #000;outline-offset:-5px}.sg7sc26-header{text-align:center;border-bottom:2px solid #000;padding-bottom:8px;margin-bottom:12px}.sg7sc26-school{font-size:19.5px;font-weight:800;margin:0}.sg7sc26-test{font-size:16px;font-weight:800;margin:2px 0 3px}.sg7sc26-lessonInfo{font-size:12.5px;font-weight:700;color:#1e293b;margin:0 0 4px}.sg7sc26-modeBadge{display:inline-block;padding:1px 9px;border:1px solid #000;border-radius:4px;font-size:12px;font-weight:800;margin-bottom:4px}.sg7sc26-meta{display:flex;justify-content:space-between;gap:8px;margin-top:5px;font-size:13px;font-weight:800;flex-wrap:wrap}.sg7sc26-studentRow{display:flex;justify-content:space-between;gap:8px;margin-top:7px;padding-top:6px;border-top:1px dashed #555;font-size:12.5px;font-weight:700;flex-wrap:wrap}.sg7sc26-sec{margin-bottom:10px}.sg7sc26-qhead{display:flex;justify-content:space-between;align-items:baseline;font-size:15px;font-weight:800;margin:11px 0 6px;padding-bottom:2px;border-bottom:1px solid #94a3b8}.sg7sc26-qmarks{font-size:12.8px;font-weight:800;white-space:nowrap;margin-left:8px}.sg7sc26-qblock{margin:6px 0 9px;break-inside:avoid;page-break-inside:avoid}.sg7sc26-q{margin:4px 0 3px 8px;font-weight:700}.sg7sc26-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 10px;margin:3px 0 5px 20px;font-size:13.2px;font-weight:600}.sg7sc26-ansLine{display:flex;align-items:flex-end;gap:7px;margin:5px 0 10px 20px;font-size:13px;font-weight:700}.sg7sc26-line{flex:1;height:22px;border-bottom:1.2px dotted #444}.sg7sc26-box{width:94%;height:82px;margin:5px 0 10px 20px;border:1px solid #666;border-radius:4px;background:repeating-linear-gradient(to bottom,transparent 0,transparent 25px,#e2e8f0 25px,#e2e8f0 26px)}.sg7sc26-medbox{height:114px}.sg7sc26-longbox{height:146px}.sg7sc26-watermark{position:fixed;right:12mm;bottom:7mm;font-size:9.5px;color:rgba(0,0,0,.44);font-style:italic;font-weight:800;letter-spacing:.4px}";
+  try{
+    var fr=document.createElement("iframe");
+    fr.style.cssText="position:fixed;right:0;bottom:0;width:0;height:0;border:0";
+    document.body.appendChild(fr);
+    var doc=fr.contentWindow.document;
+    doc.open();
+    doc.write('<!DOCTYPE html><html lang="mr"><head><meta charset="UTF-8"><title>इयत्ता 7 वी विज्ञान LBA / FA प्रश्नपत्रिका - SmartGuruji</title><style>'+pCss+'</style></head><body>'+clone.outerHTML+'</body></html>');
+    doc.close();
+    setTimeout(function(){
+      try{fr.contentWindow.focus();fr.contentWindow.print();}
+      catch(err){window.print();}
+      finally{setTimeout(function(){if(fr.parentNode){fr.parentNode.removeChild(fr);}},2000);}
+    },600);
+  }catch(e){
+    window.print();
+  }
+});
+}
+if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",initSg7Sci26);}
+else{initSg7Sci26();}
+})();
+</script>
 </body>
 </html>
